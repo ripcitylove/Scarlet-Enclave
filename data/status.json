@@ -1,0 +1,295 @@
+{
+ "generated": "2026-12-05T11:01:01+00:00",
+ "assessment": {
+  "level": "elevated",
+  "headline": "6 ground delay program(s)/closure(s)"
+ },
+ "faa": {
+  "updated": "Sat Dec 5 11:00:19 2026 GMT",
+  "ground_stops": [],
+  "ground_delays": [],
+  "delays": [],
+  "closures": [
+   {
+    "airport": "SNA",
+    "reason": "!SNA 12/004 SNA AD AP CLSD DLY 0730-1415 2612030730-2612051415",
+    "start": "Dec 03 at 07:30 UTC.",
+    "reopen": "Dec 05 at 14:15 UTC."
+   },
+   {
+    "airport": "LAX",
+    "reason": "!LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
+    "start": "May 27 at 18:26 UTC.",
+    "reopen": "May 28 at 16:00 UTC."
+   },
+   {
+    "airport": "HNL",
+    "reason": "!HNL 11/427 HNL AD AP CLSD TO V-22 VTOL 2611261248-2712291800",
+    "start": "Nov 26 at 12:48 UTC.",
+    "reopen": "Dec 29 at 18:00 UTC."
+   },
+   {
+    "airport": "SAN",
+    "reason": "!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800",
+    "start": "Oct 01 at 16:33 UTC.",
+    "reopen": "Jan 01 at 08:00 UTC."
+   },
+   {
+    "airport": "LAS",
+    "reason": "!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
+    "start": "Oct 28 at 19:26 UTC.",
+    "reopen": "Jan 27 at 23:00 UTC."
+   },
+   {
+    "airport": "HNL",
+    "reason": "!HNL 11/428 HNL AD AP CLSD TO F-35 VTOL 2611261248-2712291800",
+    "start": "Nov 26 at 12:48 UTC.",
+    "reopen": "Dec 29 at 18:00 UTC."
+   }
+  ],
+  "other": []
+ },
+ "news": [
+  {
+   "title": "L3Harris blames router incompatibility for Nov. 13 nationwide ground stop",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5JT2RoZ3RLWjZzUVZRakQ4OFA2dmNna1JOcHdDaDloM29BcGliSnJlb3Q0UHlJWkdDc2xDNDQ1NUVwVXZh?oc=5",
+   "source": "Digg",
+   "time": "2026-12-05T08:41:59+00:00"
+  },
+  {
+   "title": "How A Shutdown Could Affect Christmas Travel",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQXpYazc1NEh1SEozMEdMTVNMa2gtN1ZXbjgwSWtLc2s3SnhWakx2ZWZyZTBMNkFVRnJoeXpaM0toODlHelZhd1lDT1JRellFM3RoWXBVNjZwUUNpYlJLWWkxc09hQmU2OGpwTkl2XzFmcVF2T1pXZG9ER0NCZU0xSlZvN21IeDZKYUJaY0RnWFNoM2JZazdia2o3NzE2aXZETzY0dG9kTTgwRFcyNFZKTlZlb2VVRlBwZGRaVDdQOTVNbXJ5X0lPWS1yYlhzY1Zn?oc=5",
+   "source": "Forbes Middle East",
+   "time": "2026-12-05T06:30:43+00:00"
+  },
+  {
+   "title": "America\u2019s aviation crisis exposes the fragility of modern civilisation",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUGROdGFiTlM0eS1HMHBkSldWLU05blpDdTZiWVR5NGVzNXUtSklkY0NsUGxKY2lHdGRUZnM0Q2RhUGN0NkNPWTAtZTY3VER3ZDdqZVhUVzB3M24yeGhqenl0NzN0dlZvMU1YZTV1bnRpWDNnS3V5ZDloQkJ3NEltbF9IOUlOZUwxajJaMXVGcDVCSGhuLVFVdVpfNGdoaktGR1d0LUZoczZLZU1zLTI1cnV1MnBkSzdRNjhIS3VXOEVPNzZhSDdrbnBuVGlNVmc?oc=5",
+   "source": "Independent Australia",
+   "time": "2026-12-05T05:02:46+00:00"
+  },
+  {
+   "title": "American Airlines' Hub Halts Flights As Man Runs Toward Active Runway Before FAA Ground Stop",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSXVoY3JWcDlTYzJtRmJWcWs5RnBGcUxJaEhHcDREVnZhNEozTjdKOGFseFdKTVNSbHhLQ0M2bXhqUUF5bUVSVnNIeHNmbDZfUHZ6dm82UDZRRFIyQThmLUszX1hHbE1fR1haSXFLTkxmRXlKWGx0UHNvYkctcjBidHRld1dOMHlDOVgtRnVxYTVkRzBWLWpWOWV6S05KTjZ5TmRUSExyZ2Y3RURuMjlNdm9CMXZJb2w5SlE?oc=5",
+   "source": "TheTravel",
+   "time": "2026-12-05T04:56:00+00:00"
+  },
+  {
+   "title": "FAA Issues Ground Stop at Phoenix Sky Harbor as Thunderstorm Hits, Then Ground Delay Program",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pakRDeFVtcGFiTGNCNW5MUkJWX2swT1VVYU9RbTdEVXA3ZFN6ZWYzNkxTUkQ0blJqSk5CbDdMRklXcDctdlNuaUlKSWVPOGlNV3oteGl4R0E1TGp6Z1FCX3BXb0JySkFLekZoWkh6YlFxZnc?oc=5",
+   "source": "Avi-Go",
+   "time": "2026-12-05T04:44:37+00:00"
+  },
+  {
+   "title": "Infrastructure becomes the West\u2019s biggest vulnerability",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY0hWM1lnd3RrVUwzNURRZnMxQm04N0JoQ0tpMWp4TXFhd3JFalZTRWlnM00tUWVMdlFqUGhRUjdMR19hdWRBWEtSQVc2OUVJdjZWUjhYVHRjNUVDV3JjMmpmeGRnZ2c3RXVZU1l6YjdpaGRGZFhwa2xZcWpLTERSYkstaV9jeldVNFpsSWNMUUFEMmtqTjJWY2dXN2ptOGpVSUdWLUx3S09WYTNxUmR5dHFqTmQ2cWZuRHRaMjd3R0t5Znl30gHEAUFVX3lxTE1jSFYzWWd3dGtVTDM1RFFmczFCbTg3QmhDS2kxanhNcWF3ckVqVlNFaWczTS1RZUx2UWpQaFFSN0xHX2F1ZEFYS1JBVzY5RUl2NlZSOFhUdGM1RUNXcmMyamZ4ZGdnZzdFdVlTWXpiN2loZEZkWHBrbFlxaktMRFJiSy1pX2N6V1U0WmxJY0xRQUQya2pOMlZjZ1c3am04alVJR1YtTHdLT1ZhM3FSZHl0cWpOZDZxZm5EdFoyN3dHS3lmeXc?oc=5",
+   "source": "EL PA\u00cdS English",
+   "time": "2026-12-05T04:00:00+00:00"
+  },
+  {
+   "title": "Trump administration blames \u2018overloaded\u2019 systems for ground stop after FAA lets flights resume",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNNTB0STduR05McjVYT1F6b0NITGVEZ2laWWh4WTNGclpWYXBUWEw0UDkyMVpnZmpDU0paMGVsbDZYR1hYazduWk5FSVNveEFjMkc4R0g4YXNHV0s0VVZpUVp2QXVTeDlhZ0V0V2JXRkk2R3JBaWNUTDREUWJ4TVhNanIzWlJRVGI4LTloS0RvLVBYTFVQNmI2SmZuUHR6LTdNZm9Hd3dwcS1ldEgxSFoxa0Y0V3ZzQVZtVGNQYXNWU25fYjVZSWhfRTJaOEkyRVF1MVN1YlRJdXlVNXhKaFpLanpyeDJOdURiazdoSF93Q19OZE1pWlBUWXF2YlhZa3U0amhDQmJJSjZ0dw?oc=5",
+   "source": "KTVN",
+   "time": "2026-12-05T01:29:19+00:00"
+  },
+  {
+   "title": "Microsoft, FAA and banking outages raise questions about technology failures and security",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPc3Fhck5CNms2M0JfdkhQdFRLVF92a1lTYjNRZ19iWXBaYzEzN2doT0picVc5a2dDeVdLRWVueC1NV3VaUVpwalFwcC1VRE0wcDBVUnhGRjFJQ3loUnF1dWtsamREMGY1YTVXcmdLM05MSUNYWDRtcmFsemhEb2NzMHdnU1ktZGUxSE45NTBkZFdzTjhReGVtcVYwdDdkV3gza25NN056NGtvLVhKWThKRVJfRTRhd3ZOTVYwRGRsOWk1bVEydUIyM01wT1pfdk4zeDN1X2s5UXRIN19SVjNuX3d5VXk5Skl2c3d3a0VQdWRpWnYyN3YxSUNSaUJ5ajM0WkE?oc=5",
+   "source": "WWMT",
+   "time": "2026-12-05T01:03:24+00:00"
+  },
+  {
+   "title": "Archer spares Insitu, trims Wisk workforce to manage cash burn",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdFNEaWJGT0lFUzRWR0pOempOUkdSUHpNRnNRaWpRZDlYUWhoYTlUM2pWdWVocENuVUh1WmtwZUdsMlJUUkdxaU5TR0QyaTFvSEhCVnJCeTl3eHNwN1QtaWpnYkRHUXJNMTdOSEU5dWdodTNaSVVlQ2tLY0JpSTRkTGlSUnNBcjZZYzB5Rg?oc=5",
+   "source": "The Air Current",
+   "time": "2026-12-05T00:44:05+00:00"
+  },
+  {
+   "title": "FAA Clashes With Contractors Over What Really Caused Historic U.S. Ground Stop",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVTU1R3FsQVdrZnV0anQ3djJwNk83Q0VMOEREMTZ1UzhYZ1dXRnJFTnR4Umhzem5aTzVKMi1oamZ1Z25oMTA5eFBxbGVmNng2SnM0UzhiVXh5QmFiekFaUDItOVJHMjRyMDlhMU01OXZpaGwtMmZyWkpkU19WQzJER0QzeFpVbm5KYVFGZVdpQTFVTzNLZERhRTdsZmRnQk1XbXVjenB6OA?oc=5",
+   "source": "https://travelhost.com/",
+   "time": "2026-12-05T00:33:00+00:00"
+  },
+  {
+   "title": "FAA Halts Phoenix Sky Harbor Departures Amid Storms",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZWFkS293VTJ3eWZaa0lvWWVpSkY5a1ExbGdBSlpkbFh2eDlDa25mSTh3RUpIX1Vpd29xSGxCQlhzUWloSy1WOGprdElNMnJyRndsbDh1aHNTVXR5OEJpX0ctWmlvRlpndjlTNlNpc0pkYTdRdTBYQWlRcDJfaTFLdGNRRHowWXkza3M0anp0NFltaU9FN2tzUnpn?oc=5",
+   "source": "Wisevoter",
+   "time": "2026-12-05T00:14:00+00:00"
+  },
+  {
+   "title": "FAA Retains John Wayne Name on Orange County Airport Charts",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qQjhZM1ZlUzFncUM1c0RmVXhhVTg1MmdyOWoyZThoczFSVVhaYmd1aHhTYVNxZ0FLUkhTS1l4dHRZVlFOTmFzdlJzUTcyZjVvN0h3cEUwd0NyUno5dFI4OV9reFNNbnppU0E?oc=5",
+   "source": "cwibc.co.id",
+   "time": "2026-12-04T23:20:00+00:00"
+  },
+  {
+   "title": "Nationwide FAA ground stop disrupts flights at Chattanooga Airport Friday",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRmlCWnBnbzRtRFdKUWdiRWtEV3ZScTVubldXbXNSeGZqc0UzMmpHYllxb2h0SmQzSFNkV1V4a1E4bF92SW9YNkFEV01wbzV6bE5hNjVxaGRuR2VaYUhnT1o2UFZtc2Y0VkFxNE5wdTN6eGhaRU1lVTJUN2NpNGxBb2JwbUZxaFdSSzRFdHBJbEVqRjMwVldpV01TdlJTSzR1VVpRS0hZdmhMOWRJeS1uTVlaWVpmNnM0dlFLd0JwZEo?oc=5",
+   "source": "WTVC",
+   "time": "2026-12-04T21:48:28+00:00"
+  },
+  {
+   "title": "Atlanta Airport Begins Recovery After Extended Ground Stops as Storms Disrupt US Flights",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOU5xZVZEUFBfc1lHdXdUZnNHMjF6TVJNMHcxSXFJazlrN1BfckV3WEtXSDFWQW42eGlHUXFBVmdVQmF4YXQya1BLdHpHMEtDVm9fU09xUEFCWURjU2xjdnVjNkRPR3VuYUw0bk8xc1ZkdmFQa2RvSVI5akY4SFVIczJpMTF4d1hjSlo2eUt4ZktMQWtnVjkzanJzaUpyVlpmYWp6aDg0bE05ZldaZDZYclNBVmkxR0NKckM0cFdPTWhSanVzalNyU1lDMA?oc=5",
+   "source": "Rus Tourism News",
+   "time": "2026-12-04T20:35:49+00:00"
+  },
+  {
+   "title": "America\u2019s Digital Reckoning - TalkMarkets",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1HUVNqSGtOa0EwU0dmbFAtekdwZnpsR0ZmbzRDajBGS25FZmNlZ0o2SWhMS2JJTHFqOC0w?oc=5",
+   "source": "Howl.Link",
+   "time": "2026-12-04T20:29:00+00:00"
+  },
+  {
+   "title": "USA-FAA/GROUND STOP",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJRmhDOWotVU5qaWRYc05GTUFWWldHNF9rOUt2c0tYb3RGQVRVMlE1UXptS3ZWeTV5dmdUWEZ6QzRobTgtVUxOdW5NOVgxTWExRTVHZ2V3NVIzUWplUXRycnB6bEU2WlVhVERzMHM0d0c0WWJzdkFEclM1Zw?oc=5",
+   "source": "Buffalo News",
+   "time": "2026-12-04T20:20:56+00:00"
+  },
+  {
+   "title": "Thanksgiving travel concerns rise after rare nationwide FAA ground stop",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPemZQaXZJQmNmNGRmQl9jU3ViWldRMVFNTkd5Y3JwQ1B0MVBzWlB1UVB4ZmdGVzJ4WDJKWVdLamRSTkVwenVwTUdWS1h5WTdhdEFJNmdZekVHZU9mQWZPVGR1SzVoVlVQTTRhNmVMQnVMSE5kM05jbzhjMUI0c2RaRHBFb3lCUFFoal9oVjNFbkhlWnY1X1N5RjJxSGJ2X0Y2bTFvZXNNSFdNamlJZVh4emlfcnk4YU9qbnVzcGRXMlRkOTEteUxvRQ?oc=5",
+   "source": "WTVC",
+   "time": "2026-12-04T18:29:30+00:00"
+  },
+  {
+   "title": "GALLERY: Light Up Muncie Parade | 2026",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EenV0d0R5T3ZzNkxLZkptd2tGQk1qbkVqbUVLb2puNTg2Zlp2ZjlxekNzZEpMeFo2cHpQT2RybmR0bngtQ1NmTGw1SEYtcW5PSVRpNWZYU2dWdERtU0tsb0dsS0RZMEFvTkxB?oc=5",
+   "source": "Ball State Daily News",
+   "time": "2026-12-04T18:02:47+00:00"
+  },
+  {
+   "title": "FAA issues a ground stop for ATL Hartsfield Jackson Atlanta International Airport due to severe weather",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUEx0MVRBbzBvQzVVWm1zVEFZV3hsZUVwQ3lENG02LVhfWGk0bW9KWFRTRk5qOVdQaWU3NUdxOWRGZHRncldLMTU3QmRVVDV1TVp4X1ZtZ3Bid2p3XzQ1RlN2RTNMX0ZhQ2FLZmJJN3NBZmtqeXdTdF9EeHoxNkw1eThLMmRwT0pYUk85YmpHcw?oc=5",
+   "source": "Secret Atlanta",
+   "time": "2026-12-04T17:44:48+00:00"
+  },
+  {
+   "title": "United CEO calls for staffing and broader ATC role",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ2hDVHQzSWI4enZlYUpRMjV0X1E2SXQ2dUdrTWJPQ0xFUHAyUlNkcWhadGRsNjBlZkhUQW40U3ZQZGlqSzdRQzJRVXNrQzdYZFhQY0VnaDdaRFA5RDdyZy04QUU1eUhiNWRNTlhGYnFXVGdqSXlGcjVyWEhDblc1NFBNeWpZa29YenBNVHdR?oc=5",
+   "source": "www.insideflyer.com",
+   "time": "2026-12-04T17:39:51+00:00"
+  },
+  {
+   "title": "\u2018I'm not playing games\u2019: Mullin explodes at Democrats over ICE, FAA groundstop in heated hearing",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNcFpIRDdPRnp1ZklSZGFBdEkweDhydlBtdTFvVTQycmwwLVN2aHJXdWg3ajJTQkFZS3RsT0w2bUM2Wjc3d0YyM2pzQjZCV0ZzZnNRYUFqVUFrbjV1VVh1dFlhcTV2SEtxM0ZpbmgwMWtsRC15NkZlUng4ZzFkVVo0ckNFUGN5ckt4ZUg1NXVQR1pfbUlhUlVDbnR1SDR4MkcyR3pwc0Y4cWVDcmpCbFNCUkdHWXVibTFqcFFuNVFFVEU3TTVkcS0tMFo1QWlucnVQZWNmSDVVX3hLX1BORmVIZkZVR2VSazc3OWY4cHhMT0tyVk1uby0yXzJxVjQyQjEtN1Jr0gGIAkFVX3lxTE0tS2tOT29WTlpGWFJ4WG4tWFFWdTZTcGNySUtFejZDa0lWRnhnTWxDeC1ubnI0RURpLUFWZTBnaUV2UDRYV3FEcG9iX1pWa21Pa092V2dVTXBpZHlvMUlYTnJTWDBjSzZfU1BwY3BsT0dsY05zZ3JZMmtsZXJoY3phYW5MRjBDLXNXaE9HUjJUNGkzN2I3MVhVOVJVYUNKVk1iMUxjeHAzZC1iOXdyeVZmNEtrQ3NQbnRKTkpBZHI5TDJsMGRvRmIwQWVNaVJFUXU5YVp1d0RhaU91Y2xLS25SZVhLcFQteGlWakNjSjRPWFNndUMxZ1B0Q0ZXWXlpUFlRZDNIcUVOSA?oc=5",
+   "source": "The Economic Times",
+   "time": "2026-12-04T17:26:15+00:00"
+  },
+  {
+   "title": "Storms Force Ground Stop At ATL Airport: FAA",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb1FBd0RUOFlQaWx2Z3VXbXdwanJUdDJXWDhvSjdEQzY5SV9ucHJOdDNGSzh6WWZrNTZzeUFqNzJMbUtTM3JIN2NKMWxtYXNRVWk2WUZQb01BWVN3dWt1Q2xnVUxxcVRYWVJsNXR4c0tGNXVZaGVPX2Z5UnRVbGhraFN4V0Njdy0waGJBb0N4WXY5WHYx0gGUAUFVX3lxTFBvUUF3RFQ4WVBpbHZndVdtd3BqclR0MldYOG9KN0RDNjlJX25wck50M0ZLOHpZZms1NnN5QWo3MkxtS1Mzckg3Y0oxbG1hc1FVaTZZRlBvTUFZU3d1a3VDbGdVTHFxVFhZUmw1dHhzS0Y1dVloZU9fZnlSdFVsaGtoU3hXQ2N3LTBoYkFvQ3hZdjlYdjE?oc=5",
+   "source": "Patch",
+   "time": "2026-12-04T17:10:32+00:00"
+  },
+  {
+   "title": "FAA Orders Ground Stop at Atlanta Airport as Low Visibility Hits Flights | AviNews",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeFBEVjhqLUtJdGFXMXhjWHhGd0VvM05kbTZfNVI1XzliWFQ4al93dVNEM3NyVFIwbXdRSUY2SEFUNEVYSTlncERrSy0tTHRRVFZfX0xaYzVRLXhEYlBEd0hWUFBacGRoU3ZGbndTZ01DeGxuaWMyZ3ZBMjJXU29ZQWJpN25sTnZiZmNB?oc=5",
+   "source": "cedarnews.net",
+   "time": "2026-12-04T17:00:48+00:00"
+  },
+  {
+   "title": "United Airlines briefly has 'systemwide' disruption to departing flights",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUVZyN2R0UTkxamlYbkVMdm5hTmg3MWxXcXRYRHNKZWJtUzBNdVlpRXh1MDJncVp2WldRY2NaYTdvX3ZYX0Q3SjBkUVBTcGJ4cERRekVSSERDS2xCODBoUldYUERKQ0pmU01UbWktQVlUZzRjZGhZS3lFdFIxeWpGZHJsejNSdjhGR3oyWl9HM0o2X2xMN2lBa3BsUnBGRy1YLVdFQVBmNmrSAa4BQVVfeXFMUDQ1R0UtRDJDVmxZUEJ4eTZQang4VUZ6WXFKV1dIdWJMYlMtZUtRSExQSXFGWU45SFl3Tm9QbktJbS14cklZTUpjZnFuNlZGYTcxREZzcUducTRhT0NnTURaZW1lUmtmUnh0SW9lTW9OZEMtdGtRNzlpWlVKNWp5QjdPdzF1R0RBYnJzX3dUTnV5WW1FMEY4bjBnUHVPRUtkazlrTzBjc3hXQTZEZUZR?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-04T16:57:00+00:00"
+  },
+  {
+   "title": "FAA Orders Ground Stop at Atlanta Airport as Low Visibility Hits Flights",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJb1NCRDNIN3BrRXZRNmZIOEdRZ3BONVZVU0pSQmNpczN4VVJXa2QxdVdnYzRHNDV1MGhHV1MybVFPeHZ2RnhKU1JkUWMxdUwyVjRaTlV3dUx3NDdHM0V5cmZNOVZXWUFQNWZHVFJ3SXFkeXM?oc=5",
+   "source": "Avi-Go",
+   "time": "2026-12-04T16:52:19+00:00"
+  },
+  {
+   "title": "Holiday Season Weighs Private Jets Against Semi-Private and Premium Airline Cabins After November FAA Ground Stop",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CTVQxSVhWOC1FRFJkeC1FRGdPWXhteXdfV2V4TDhYSFpOTS0tbkpCV0hTb3RlNmJqMDIydE13elh4UUI0LUY5eTJ2WVVrZndVeWd5Nlc0V0ZnYjBXbFNRRU1IcUIzVkw4N2pELTdJM18tN1U?oc=5",
+   "source": "Avi-Go",
+   "time": "2026-12-04T16:45:42+00:00"
+  },
+  {
+   "title": "Second ground stop issued at Hartsfield-Jackson due to thunderstorms, FAA says",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdlcxR1JtUEh1UG4yU3JGSjRJZWxqOWJFdWxPOWFZaF8zMUlERDBHRXBtU2xwVzdmVGVteWRaNDFCSE8zVXBucmxIRzdFbzNDTkVRcmtfODJNMGxnYkc2S2tzNWhrNTRQbTlkN0Z5bktRNXZYb091dGd5R1ZVNzE0aEJsN2UtWkE2a1FWOHp5cHFNWXNXWDh0NjlSc1NfaWctVjFXOGVzSTg1U0tjNUVlZjM5MW94cFI2UXQyMlI2UDZMSFRVWkl5bXRzVzB4SXVNZ2U1RUVMeGJTYzc2ekxDaDFIZG5hZUpkUVltSnpwMTUxQQ?oc=5",
+   "source": "11Alive.com",
+   "time": "2026-12-04T16:41:00+00:00"
+  },
+  {
+   "title": "Why conspiracy theories thrive during uncertainty",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVnREb0ZCbWl6YWpoUEx1RkNxdkc3anl4LVRIZldoZGZ2Z1FvYXlkTk5Pa0F6cHM1WTJwbzd3X2hEZmRpSHdnd3dSX1JZTjMtbnVRcmNXaVp5ZXRkeHRzOUtFNWVpbno0TG9jVE00QWk0VENacFpOS2V5Q1NwUzVxeW5xOTl3NEM2ZUJSNm1NWU9hRmpRSHZiWGRQME1vWG9vQXAtbdIBpAFBVV95cUxPVnREb0ZCbWl6YWpoUEx1RkNxdkc3anl4LVRIZldoZGZ2Z1FvYXlkTk5Pa0F6cHM1WTJwbzd3X2hEZmRpSHdnd3dSX1JZTjMtbnVRcmNXaVp5ZXRkeHRzOUtFNWVpbno0TG9jVE00QWk0VENacFpOS2V5Q1NwUzVxeW5xOTl3NEM2ZUJSNm1NWU9hRmpRSHZiWGRQME1vWG9vQXAtbQ?oc=5",
+   "source": "upi",
+   "time": "2026-12-04T15:54:00+00:00"
+  },
+  {
+   "title": "FAA Halts Atlanta-Bound Flights Over Low Visibility",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONFJSR3Z0ZHhodFdPSkl4T1VXSHZDc204UmRqdVBaMWhwUXNMTGlwN2tuYWF6aXVPY295eUdhaTNCSm5NNldGNXU4WUEwZk82TkFheFktRUFVMi13aW5WN24yaXVhUFM2YzEyLUVZRUJqVjlqWE5NQTZnN3pvYm5GVUFoY2RUek9YN2RKRmRzemhUdEZzN1pJcVVBUlg1dUU1?oc=5",
+   "source": "Wisevoter",
+   "time": "2026-12-04T14:58:00+00:00"
+  },
+  {
+   "title": "Three Ball State football players earn All-Conference team nominations",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTjZzWWFjeFQydW9EZFNPYmNPVm5MR3FsR05xQkNiQjZ2VzVod0pvVVk2eGpZOXRFcVZfRk9OMHAwendyMVk1THZNemk0TXhleXJjdmJSaWxZUmJDUkRhUW1KcGlKeVBJQWZBQjVES1hRNWlkdFJWOTNNQ2hPQnFFbndpNTZZVzZFeFRIUmJLcmlrY3JHYlJGZzJRMzU2dEV4ZXEyYm5TNlhRRXVxQVJNTjlEdFo5djBTbS11b3NPQQ?oc=5",
+   "source": "Ball State Daily News",
+   "time": "2026-12-04T14:02:21+00:00"
+  },
+  {
+   "title": "FAA issues groundstop for departures to Hartsfield-Jackson",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRWxkbTY0SnRWMFp4SkVxYmo1ZDdGQ3l6a0JOYWtNX09scGdFZ3ZFbU90TUVqMWR1Z0JhNXpIYWZ5SHp4X252N2QwNzhwNTQzUHotbGtyMjhLeDBuZ0JfQ3NYaDdsMldqbmd4YzNpLWpvczFOUUJkbG10Y05hOHo5U3k0MWswM0hZUFZlbGZUeTNvOU5ia2VkNE9QMWJCdGgtY1RFMWRyRDRtYlp6cWlvT2h2R1FVYVhsbkx4TGJpbFZBZ1RLVzNDZUlvaC1HeC1fd0NTYUx2NmdHVFNwTEpwSWhSYw?oc=5",
+   "source": "11Alive.com",
+   "time": "2026-12-04T13:35:00+00:00"
+  },
+  {
+   "title": "Ground stop issued for departures to Hartsfield-Jackson airport due to low visibility, FAA says",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRFZrLU1RSmw2TXBRN0kyeHRzUTZ3VFAzQ2NhdDlFazZCX3V3SEg3Rk02RnhpWGREc0ZYcFVJZkd5ZUR5WmpaQXRnSDhzNlh1YkZMSG5taU1qYW1sOUV5ZTRwQ2I1S2hzR1BabW5GVDQ0MDNlaTFfQkZWSkZUS0FXV3FTV2Z0dXpHZEZrV1hXcUdxS0VFaWhuMmpzT04?oc=5",
+   "source": "Yahoo",
+   "time": "2026-12-04T13:08:51+00:00"
+  },
+  {
+   "title": "Travel nightmare as FAA orders ground stop at America's busiest airport in Atlanta",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdmo4MFZ1SUU3TDZOdWZJMXBDVXRJNUtmSzVqWGQxS0RZeDdoYkxkdGZVYVZ4a1RMNHBWQjM2M1J5dmU0Vk83RXUzaHJMTFNSSzFCdUI2bW5fX1gwOVhYQ2l1QU9KeVF5bFotWGNZWWYzVkVvOWNaa3cxZWRhYTE3UUNPWm8xS0NJNFFyUDhXTFk2dFZxNGc2T1VFUWt2T25WQ1V6WXZuVFFfSDNPeXNtbUN3LWxiZEx3QlJsbHcwTnJZYUlneWRGRVNjUnZhd1ZISmdOOWNibw?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "time": "2026-12-04T13:08:14+00:00"
+  },
+  {
+   "title": "Ground stop ends; flights delayed for 15 minutes at Hartsfield-Jackson due to low visibility, FAA says",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUW5Sc3Y3eXNzTFQ5MUNBSE5KUjZFdDFrT2o1UkNNYkxJOUctOWFzaGVSWjQtWDUzVS1iWVVfYWhVVms5M29STVNCZDIxMjJ4QzdKMWpjbTRYZ2k0VllzbGR1VzU4U0Z4VEJYUGxQTEpEVmhjTGVqLUs2YW4wNXVhNUdkRVp6MUFzMGczcU4ycTlRVlBuV1RJTVY5dW5QcF8zSUVhVXRZTXF3OVFLVDl2bnYxZXhZRXFzOU9PclJKQmZ2OXY1X3BwREtadm84d3hkZURQc0FnR3lSZGFVb2huVWJxZGt0aFNYNE9MM2JJaUhDTmM?oc=5",
+   "source": "11Alive.com",
+   "time": "2026-12-04T13:08:00+00:00"
+  },
+  {
+   "title": "Bitcoin Sinks as NSA Flags AI Cryptography Risks, Gold Surges Amid Payments System Disruptions",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSHpVOUJNdC1qbnh2TjR3V3g4N21IS1o0NmJYMEFTd25SeDFRUVNra0tZU09WaFd3cmZpYlhzN2k4V0pwV01kMGtBU3pZUnJOZmVTNlpuUlEtSjNFaWlxNGs4QTZ5OFk5TEc0aURBTzBNOVdVMl9xa1B4dEhNOFJtdTctT1lNQTRkeklnOE85Y2lTd2M1cHFNRXBFdkYtdVlFTkZsOUJkZE5PelM0cklSV1hhdXJSdkcxN1VDQkFZWkN1Wi1zbHNRdVFvRVFTYUU0RWRuRGVn?oc=5",
+   "source": "VT Markets",
+   "time": "2026-12-04T11:38:19+00:00"
+  },
+  {
+   "title": "Mullin defends taking government plane to LSU-Texas game after nationwide ground stop",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTEZNX3VVQnZYc0ZWN1pQQWs4b3BXNXNEakQtemdvMEVhQ2RzanlqLWtDOXhHNjR2ajV5cEhIQmZ5ZGhhdmhtSnhiWW1EbkVDdS1fY3ZlV1VXTkRPZV9GMWtSUGFVSmd0SFBWdk9RRGQwT3dIbXVzWEYxaG9TUnlOMWJPaTVoend4ZHdDV3JEb1lZSTlMWTR5UHRkSTN3bnNnSExr0gGoAUFVX3lxTE9aWDRSdDc5U1NjTkVkWTd6SHFtQVFWNDRRVUNVdG1MQThHT2kzN19kQzIzQk1wMzdNQ2o2bURFTi1NY1BFbUJBVnFzR3dGLUE4UnVTeDJWeVBKT3Brd3ZKcUVkeFhMMkRPdnJlWm5sVEI2eVZhcjQwdmdfSHo4NTFBZXlNOTk4LW5kUGV0NjlxbE1HMWlJYzM2TnJYUU5WalBNUmw0MDN5Vg?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-04T11:27:42+00:00"
+  },
+  {
+   "title": "\u2018Water or power might be next\u2019: Doomsday preppers finalize plans as outages worsen \u2014 Generac CEO warns \u2018plan ahead\u2019",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdW5tMXVSVWRHVWFSWVJTbmI5V3ZoVk91b0dxZHI5Vl84N285TzhYTm1WOUpWSUlWMXl0dXNOTWl1QnBwdmo4dGdmV0ZMckFfeUxOVDNhZlEtUWtBaVJQaDRaZjFqeDZwWGpsVVpheUtQbDVFMVd2czI0WlU0elpkdQ?oc=5",
+   "source": "AOL.com",
+   "time": "2026-12-04T11:15:00+00:00"
+  },
+  {
+   "title": "Recent IT outages expose ITAD modernization opportunities",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnRUaHNKTGJiRkY0VVFxWlJEYzBHM1NkRVJCQmk3NXgwZUIzQXQ0ekUzWEhuQ3NaaXdrRUkxU2pBZE5HZXJLS3psRTI5TkthYnZwcHlKT1dfejc4aWZQSWVraFJsQkhkUjRORFdNczlEZUZIQjRkeTVEWFdjbGxldEpNNzFvQTNBSy1oaWdjT2s5LTBBbUpSV3hHa3NMV0VhZnFFUzVkQkhYbS1r?oc=5",
+   "source": "Resource Recycling",
+   "time": "2026-12-04T11:04:12+00:00"
+  },
+  {
+   "title": "Infighting over FAA ground stop continues as public tech worries mount",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTGtlRklSc09CbFIwYkpvOEF6UFBPcnE4aGdoX3FtRndIRjFFSmk3NEhwUVNQTzRtYWVFNW1FMWVGOU9rSG1BcU5weXRxV3NFZGRtY3FMSldsOTlPVTF2SjhDbmRjTTAyVXRLUkxtU0JzM1hSaHpSYU5MTDNRN29tLTVlTmlSbGs3elNJdkZDWW4yUjhSdkE?oc=5",
+   "source": "Washington Examiner",
+   "time": "2026-12-04T10:46:51+00:00"
+  },
+  {
+   "title": "Year Ender 2026: Major Tech Outages That Disrupted The Digital World",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS0lraFROMUlDcHJiN1VtMlFkUkhhSlU0NlZFZkgtcklBOFBNc3dqQ2xiOTk2cUZncktiMXNrZjV1NXBiVjVBdklNS0FrTlNWWS1YS1pQMmszSTl5aFhtNDY4X3VTMTUwOUZFeWx0aHAyY2dHb2RCeVNVVTJDN0doZS1uYXpKOG9sUzFZR2JkcTNJODd2REdjdnpJNmJLcFN2X0hwQ2c2N3otcTIzbFFad3dZLXNNRlA5ZmZ1bWNZTS1CRUItZUNwTFhYaEI2Z9IB0wFBVV95cUxObFpVdkJ2M3huNDJqWS1GaXNKck16aG1KQkl0ek5Ec3d4cl9FQm41aWx2Z21HNWpOYjFoNVEtdGFSWTNwNWxlMmdFa2xfenNpVktIMW5iQUhMUEhuVXJSeXpLRkpoekl3R2JnSjZoRmRmb2NPTjllUEY0RG9KOE5lbjhQVXNDOGtnNjZaQmtkZG5wdjlINlVCaGZQWHN6cjJ4ZEhYSEtZdjgtUFNZci1fMElRYUpKVzZLaFJxUXlFbGhGbWRuc3JnU0NOem9WNlJVOVM4?oc=5",
+   "source": "Times Now",
+   "time": "2026-12-04T09:36:00+00:00"
+  }
+ ],
+ "errors": []
+}
