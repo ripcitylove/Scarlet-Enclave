@@ -1,0 +1,314 @@
+{
+ "generated": "2026-12-12T04:46:35+00:00",
+ "assessment": {
+  "level": "elevated",
+  "headline": "9 ground delay program(s)/closure(s)"
+ },
+ "faa": {
+  "updated": "Sat Dec 12 04:45:47 2026 GMT",
+  "ground_stops": [],
+  "ground_delays": [
+   {
+    "airport": "SAN",
+    "reason": "runway maintenance",
+    "avg": "1 hour and 35 minutes",
+    "max": "4 hours and 48 minutes"
+   }
+  ],
+  "delays": [],
+  "closures": [
+   {
+    "airport": "SNA",
+    "reason": "!SNA 12/024 SNA AD AP CLSD DLY 0730-1415 2612080730-2612121415",
+    "start": "Dec 08 at 07:30 UTC.",
+    "reopen": "Dec 12 at 14:15 UTC."
+   },
+   {
+    "airport": "FLL",
+    "reason": "!FLL 12/108 FLL AD AP CLSD TO TRANSIENT ACFT EXC 48HR PPR CTC FBO NATIONAL JETS 954-359-9900, FOUNTAINBLEAU AVIATION 954-887-6787, SIGNATURE AVIATION 954-359-0000, SHELTAIR AVIATION 954-359-3200 2612111236-2612152359",
+    "start": "Dec 11 at 12:36 UTC.",
+    "reopen": "Dec 15 at 23:59 UTC."
+   },
+   {
+    "airport": "LAX",
+    "reason": "!LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
+    "start": "May 27 at 18:26 UTC.",
+    "reopen": "May 28 at 16:00 UTC."
+   },
+   {
+    "airport": "HNL",
+    "reason": "!HNL 11/427 HNL AD AP CLSD TO V-22 VTOL 2611261248-2712291800",
+    "start": "Nov 26 at 12:48 UTC.",
+    "reopen": "Dec 29 at 18:00 UTC."
+   },
+   {
+    "airport": "EWR",
+    "reason": "!EWR 12/069 EWR AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 973-624-1660 2612091452-2612141100",
+    "start": "Dec 09 at 14:52 UTC.",
+    "reopen": "Dec 14 at 11:00 UTC."
+   },
+   {
+    "airport": "SAN",
+    "reason": "!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800",
+    "start": "Oct 01 at 16:33 UTC.",
+    "reopen": "Jan 01 at 08:00 UTC."
+   },
+   {
+    "airport": "LAS",
+    "reason": "!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
+    "start": "Oct 28 at 19:26 UTC.",
+    "reopen": "Jan 27 at 23:00 UTC."
+   },
+   {
+    "airport": "HNL",
+    "reason": "!HNL 11/428 HNL AD AP CLSD TO F-35 VTOL 2611261248-2712291800",
+    "start": "Nov 26 at 12:48 UTC.",
+    "reopen": "Dec 29 at 18:00 UTC."
+   }
+  ],
+  "other": []
+ },
+ "news": [
+  {
+   "title": "Ground stop lifted at San Diego after runway light repair",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbjJnRXRWdmYzS2VsU2xhYi1iYVl0bWV4ei1BaEpJaFhJSF8tZHJjZzVJQjFmRHc1UWp2UHdyRm1LN2xJUXNad2JLX29ZdXZoVG1sSTM3MnJMaGlDaGdiQWh5MXNLTHN6V0t6dktFeUl5MElxdDJCZEJlT2lxMXBDWGhXVE9Db0dkZ0MxUjVmQQ?oc=5",
+   "source": "https://www.thetraveler.org/",
+   "time": "2026-12-12T04:10:50+00:00"
+  },
+  {
+   "title": "FAA Grounds All U.S. Flights Amid \"Extraordinary\" Equipment Outage",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR2xSMC00MTUweWtGQ0JvMXctQmFDa3NxYWJvOVNuMXcyUkdtTVhFV1VqWkFOSDk0b0thdXRXczRjVUFqQ3hqU0Vta2Mzb2FzUVJCODFNc3JVVmFndTFkbEkzS19zNDZGLTY3UTFUX0hQZWxGWDNXZ2xOQlNyNFE0cjVsTDlqZWZuRy1odHVn?oc=5",
+   "source": "Vocal",
+   "time": "2026-12-12T04:10:21+00:00"
+  },
+  {
+   "title": "Why was there a ground stop at San Diego airport? Crews had to fix a runway light",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS2k5aGVOc2hDbURsejFqQTRRaWlyZkdTYkE0UE9tcUZpY1dQS2Izb2x5X2ptdlVHWVJiV1pkTVVpOHIzZlhIOUhJRjRBLWhRNnp0N01RaUVnVTZ0aVFnczBWUWN6ZXljMlBsRjlMbzV1OGt3cU5rejlnRG10RTdwU0ZPQi1ZcHg1MFZrTHpldzFrZ1F2N05kcFVlVUVMRnJqSXk4TnhudnQtQUNaZWk0Y2RndDU?oc=5",
+   "source": "Nacionale",
+   "time": "2026-12-12T03:57:50+00:00"
+  },
+  {
+   "title": "Ground Stop Issued at San Diego International Airport for Runway Light Repair; Flights Diverted",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TOFNJNU91Z08ydnRXVVhIUHBzSDF4SlhYeThLcG5WdjFKX2wxNTBJcnh1aEs1ckNsRzJBZGNyNkktb3hIbi10OS1Xd1FWZnFONGM3bjhncVBBcGc3bzdsMWF5Rk5JXzN3bkZzeHJlU1FVRkk?oc=5",
+   "source": "Avi-Go",
+   "time": "2026-12-12T02:38:37+00:00"
+  },
+  {
+   "title": "San Diego airport ground stop lifted after runway light repair",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRzhKTnNUSVVsWm1ZRnFPOEd4SGxycmE3c1RLcDhOUTY0NGtiVEZ6VE1XcWtIMTB6by1IYWpDMU5mbUJmM2lraGNSXzI4ZTl6UERTRG9BaTh2OFFzVlFKV2NLV056Uks5REJzMXJudWg1TXllWEpSV3h6N0dPVlZQeEFRcU1KbWJuMTF5TjdjZGZOWVcwdHc?oc=5",
+   "source": "https://www.thetraveler.org/",
+   "time": "2026-12-12T02:30:50+00:00"
+  },
+  {
+   "title": "Ground stop lifted at San Diego international Airport",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQjlSdkVJYTgtUTV3dUQxWF9yMVowT1A0R05ESllfT1RpMm4zMDNQT1RwNEIwbEw5ODFvUkdjRER3N2ZnNU9TVk9fSTNTSGRka0JMZllJdFgzczAxZXlsZzN0ZE5VcnE0VE4xWmF6N2hHZ2lEbi1PRWNoU29LU3pFeVowTnR3X1ZJZmw0WUFuVUx1eVQyRXZmR2RiZ3JuRlZlUlpldFlRek1tUTQydllVSkRlR0w4MHBVMUcydHdwUG1IaGVib3YwYW1PQS1FbnJZV1E?oc=5",
+   "source": "cbs8.com",
+   "time": "2026-12-12T01:52:00+00:00"
+  },
+  {
+   "title": "Ryanair hit by data leak affecting 500,000 passengers",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0tYN0l5RXZuV3U5UFZGYUtfZ1NQYmJXY3gyMEVGWXpWMEtTdXh3V25GQkNLZzA3alphcEM0LTlKR2JvOVY1UHBWdGVBVHpTakRTMWhVeUluWThWd1Z3VXVhRjJUOFdSWWhTQ09mOUhZWnN2UjRoY2V4TDRUYm5xWUh5SGU2WDI0NUR5X3FHc2tLN21DWE9Qd1Nn?oc=5",
+   "source": "Newswav",
+   "time": "2026-12-12T01:37:00+00:00"
+  },
+  {
+   "title": "Ground stop extended to 6 p.m. at San Diego International Airport",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeWNKRnFkX3VmUFJ2eEwyR0U5Q2k0N0FVLW9kdTRuZFBFRjdVeXhRR2tacy04UVZhX29pa0NkYVNCUkxoYmh4SS1rc2xXU3VNWkVsZXd4OEJNV01mTEZaNTdlLXlPR2hXS1pWY0xFSEh4dEV6bEkwaktwR0hFYjdDclZ6Q3pFb3BiSGJPbnRySVJBNU5hM0liYlR2cVU3UGQ1b1FuaUp4US1iWFU1UnJ4S1lHNHRiVWlsalFibVRLbVJ2TmpQY0FpZVg0WDBxR0ZCWEpVdXBDTzczT1pOUU1r?oc=5",
+   "source": "cbs8.com",
+   "time": "2026-12-12T01:08:00+00:00"
+  },
+  {
+   "title": "Trappe Launches Balloon-Lifted House From Temecula Toward Arizona",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vS2FqbVZ4TFcxM29UWVZ0Uk12NFo5NDNFWG1VOS1aaHhKc0E3Rjh1TWstMWRPLWhvdjFKSEtFb084ajNobU1vcTZGZUVGSWd6MXRFV016TEVLeVJYS0EyQ2hn?oc=5",
+   "source": "cwibc.co.id",
+   "time": "2026-12-12T00:49:52+00:00"
+  },
+  {
+   "title": "Pilot killed in plane crash, authorities say",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdmRLVnYyamV0UG1vU2pkYlkxVjVYMEZ1VlpHSkktNzFiWmt1bXVNd244LXo5MnNUdjVSQUdsRTNEUjh1UzJKRldXQkpnSW1XdVBiNzJkZExxVE9DWnAzSm5fRG1wazdxdlloRE9NRW9JUUhITURGM0Q0bUJWaXFYeVVHdzNWVTJ3MWhXTmZiaTUyZ9IBkgFBVV95cUxPdmRLVnYyamV0UG1vU2pkYlkxVjVYMEZ1VlpHSkktNzFiWmt1bXVNd244LXo5MnNUdjVSQUdsRTNEUjh1UzJKRldXQkpnSW1XdVBiNzJkZExxVE9DWnAzSm5fRG1wazdxdlloRE9NRW9JUUhITURGM0Q0bUJWaXFYeVVHdzNWVTJ3MWhXTmZiaTUyZw?oc=5",
+   "source": "WSMV",
+   "time": "2026-12-12T00:19:43+00:00"
+  },
+  {
+   "title": "Breaking News: FAA issues ground stop at SAN for runway maintenance",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMVB2bDVXcXNBNkNzZHlVbmVGQzhSN0hLVThGOFIwTzVaMEoweHBLRjV5d2JBdTZhOXU5WjFCQ0kxY29fUF9lLTRFRDhfVURmRDNxenVNcmxVTGhnMFd5UnRwc25zRHdSOVBqUTBKSzBYd3VJNk96S2YyVGtUN0UzSjVSOWR5eGc0Mm1NaEx3bFVSWm95cWJteHgtcDBmU0dWbXY5UC0wY0ZZRlBGZHZEcldGdGQ1U20xc1hiMVE1RWdoenRnanRXMVBVTFhvRm1JNTNIcjZZajZBWDZUSHJfWVJ3bw?oc=5",
+   "source": "cbs8.com",
+   "time": "2026-12-11T23:49:00+00:00"
+  },
+  {
+   "title": "Delaware County Democratic Caucus appoints Andrew Shermeta as City Council member",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZnRKSWRjbG5TS3BxRkx3SGRET2VfclBIV2Jub09hLVFHZlRGLXplMDJHaks5MGcwOVNfVlZlQkZoa04td0paN1o5UlY5WE9mWWVkMWo1THRaZm0tSXBPWFFBY1hEQVVzVTZiMjlSSVJCTl9EY3ZNbU8tU1NicnpFOTFfZHIzZw?oc=5",
+   "source": "Ball State Daily News",
+   "time": "2026-12-11T23:45:17+00:00"
+  },
+  {
+   "title": "New Mobile Market from Second Harvest Food Bank, Pacers Foundation expected to reach thousands",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVUNiZ0o3SXFtY0xzVlE0ekxBbGJmTjNSYlQ0NDM5VXI4bEtobnhNQ19qLWU1Z1FkOG01VEpHTmVjcmo4LTQyTGdqT1ZVLTZlV3VQZ1ktTm9nQko4WHZqM2RlVFJ6NHFlMVJLbzMzbGpXMHBPMkxXWWpHVFk5RkpYZGVlQ0xkT2tnSm1JVDRxNE9oeUNuRWlrdERXdURTckRfdjFmOTE3UWhXeXZjV3FCRWRMMHk2eXFmSzVJWjd6WjFaVmpxZFR0dkRkVlZfdzdwV3AxcG4tSjhWLUtXYmc?oc=5",
+   "source": "Ball State Daily News",
+   "time": "2026-12-11T23:32:30+00:00"
+  },
+  {
+   "title": "Amadeus outage disrupts Japan flights, over 9,000 travelers hit",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUWQwV25uYTBJV1JzQUZNQmxyNUMtVm9qbkNhSHhQRUJvT1JHblpVRlZmVmEyY2hScjlXQTBXSTRkbnRaNGVPTXdCNkR1SlIzLUFCZW4wVWl3b05VYXktWnQ0Vm5kaEVoZUljRGtLOWM5MlhzTWotd1B2ampHRU1vX1lTYnU0N25OMHpTeG9UWWNZLTFpd1E?oc=5",
+   "source": "https://www.thetraveler.org/",
+   "time": "2026-12-11T23:10:50+00:00"
+  },
+  {
+   "title": "US lawmakers propose additional USD 12.5 billion for FAA air traffic control upgrades",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOODc2dVJOX2w1Q1ZnZjd1QkxsZ0Y2Z2ZSNWVOMXBYVGtIWl94cFp4MDJvNUlXaWNxbDMwMUU2RG82Vm5WNDJYQWQzVEZfZFJqdm9oUDhyV1VneW1VTGIxUGJWQW5RM2lrWTRXaDgybFc3SXpxSFFnWTU5OTI1NUwxU1BiejBKX09FS2IyRVE3XzJ5VTlwMUR0VmNWR2tVY01DWVBZeUNxVC1lWDhwMGVRd0lTRklhXzIwOTJlTVF4U2xkSm1oMTgzelB5cFNEQVgtREZJ?oc=5",
+   "source": "PropNewsTime",
+   "time": "2026-12-11T23:00:53+00:00"
+  },
+  {
+   "title": "Maryland Heights unveils plans for development near Creve Coeur Lake",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOFM4N0liSEJYa20wQlRRSUxlNXIyTHRLX1ZEV281eFZQa2Vza3JENktZbDhUem01MDhqakRJZ2VuVElkX2ZhQm5uTkpJdXJoUFVROXNBOURTYWZZMnY1d282cXo3SUswYy1tdDVsTjhSejZXaDM5Mzl3cDZZT1ljMFpHdnJwSWJ0NVU5UWNFQjRwU2VENnlMSEl0YkhLWnRpWDAtbTNWQnN4clJuRXNvSzZJVDNyOExtY3FIaG9qTjI2WmllbzlSUmln?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "time": "2026-12-11T21:55:00+00:00"
+  },
+  {
+   "title": "Singapore Changi Airport Reports Cyberattack Exposing Passport Details of About 1.7 Million Passengers",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1udDc0YWluaTBJMkFObjN0ZWo4MlFpMTE3YzJmUjk1TE1YaDg2R0syS1ZrbW4yZWhvYWdkNU1wS1RxTDNZUERqektQRkFkOXhldlVHRi1sZGgwQVdOcWViV2lrc3VDNzFVRm9DTE1IbGtvZTg?oc=5",
+   "source": "Avi-Go",
+   "time": "2026-12-11T20:45:07+00:00"
+  },
+  {
+   "title": "SpaceX Offers Free 'Cleared' Launch-Planning Tool to Airlines as IATA Flags Airspace Disruptions",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mZXZNZWM4UFFuU21BNE1Ka3FxWHc5cWxBZXcydFJ3cVNuWGs1bjNrdUpQTG1rVTUyQV9LMDhob1ZWQmRZQ2RzS1RibVVjUHlDVUxCc3pZT244bkt6Y2FSYVZfODZvMFN1T2U0NmhUVnpsM0k?oc=5",
+   "source": "Avi-Go",
+   "time": "2026-12-11T20:40:14+00:00"
+  },
+  {
+   "title": "FAA Warns of TFRs in South Florida through January 3",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRUN5V3cwQUtoWDBHVnlVOVZWLTVMMkhVWFc2amtVLVhqN25Zb2ljWlNmUy1fajVrcjExSWJfeWNqbkJ1TnNGR05hWTQyWDJVQ0FOWms1S2lldzdtSllRNDRrME9WZzRITEJNeU1ubHRkWjdwYXMzRnJweVZVZ2ZET2tRenREbkFpcEZXODJlNTJMelpGaDVIcGFaQUtRbFlqeWR0MC1nc1pWdzlK?oc=5",
+   "source": "Aviation International News",
+   "time": "2026-12-11T20:25:17+00:00"
+  },
+  {
+   "title": "Real-time airspace tools aim to make Florida rocket launches routine",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZTdtTG5DQVN5R1RueEFnVTF3U1V5cll3a05nV3IzVGhtVlZLaVBPUERkSHFoZEszWjJnVHhUN0Y4OG5HaTVWeHlmZU5FZmdwWXBzM3hyM2UzLVdueWcyc3c2SXQ1em4weGFRa3Y2U0V6TmRNS0VzUHB6Qy1BbklTbzZpNlcxem1DWkJiLXRNVnRVeWdZVl9vbDcwdFVRQQ?oc=5",
+   "source": "https://www.thetraveler.org/",
+   "time": "2026-12-11T20:05:50+00:00"
+  },
+  {
+   "title": "Nothing to See Here",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSnRqTGRXc3U2YUxPc0ZJTVJZUFlueFhiTmVLbkpYclphUGkzejcycDN6N2padmk0UmxSTGxuUWs4Uk5aajFVRV9LMV96Z0d0M0QwbFJNeGV4bkZGRWZ2MTBzQ0xjQTdRYl9aYW1WOTdlcUNCMzBjVjdPeS16elIwR1hmcDlvN01nc3cySzZUTkxFMnFq?oc=5",
+   "source": "Security Info Watch",
+   "time": "2026-12-11T19:20:12+00:00"
+  },
+  {
+   "title": "A $12.5 billion plan could transform America\u2019s aging air traffic system",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaE9LRjQ3RFhNek1VWFExaDJ0VnFpN2lPU1oxLTQ3OUl2OFF6eVpubnU1UFV6eDNoOWJ6UG9PUUd0WmgxRldKWXU0UjBGeDNsYnRQbm5Xdk80RFdCdDZjbGNEelk0VkQ1djZNSlFKRWxrcEpOWXd6UkNCMkg0eS1WVWNadw?oc=5",
+   "source": "Yahoo",
+   "time": "2026-12-11T19:00:00+00:00"
+  },
+  {
+   "title": "Hertz Survey Finds Americans Prioritizing Flexibility and Affordability This Christmas",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ2RaS1ZreUx3Z2JycHJMMVNJeE12UHNMN05GcngwamRUT3IySFhHYzhMQmFXNHp0SlZmRzI5eVYxc1BkbWdsTTFLMzFWQXhKLU9IMldGQXlEb2pRQ3NuVTNPZjRGenFuLU43T3JwdGcxYUs1M2ptN1pzVEsxblF5SWV2Njg4Y2pOTXl6anJFNjk3Y2ZJRm83c2ZCeWlndHJ0T3A3Y2lPcXZmajBXbmFkUXV0QkhwWmcyZnA4NnZ0RXVaTTFjXzVyVEFQdw?oc=5",
+   "source": "FTN news",
+   "time": "2026-12-11T18:31:33+00:00"
+  },
+  {
+   "title": "Trump official seeks $50 billion for air traffic control after outage",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMWw2S29QbXgzZ2M4a3NaZUg4MVd1UlppQXVIRjhzTHk2XzVYWmRTYS1ScEIxVWQzcXluYzZDeUNTakJiVHZkSFRCUnNvSm1xSHM3S0ZpQm9sUkpkQjhmNzMxWThCV0lpanFHV25ycjI2bVdjRkNQdG01MktRaHBuX3luUExnQTdZWTNsZE8yaFVpRk9WTWxvYy1R?oc=5",
+   "source": "DD News",
+   "time": "2026-12-11T18:22:32+00:00"
+  },
+  {
+   "title": "Amadeus outage disrupts flights across Japan and Hong Kong",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc1dvbE11U1d5SFJsaFdtd05BTm1laWFHZXo0WUk4N0djd0RPR0JQNUoxSlZfSE1hd0gxWnJlbFhDcll6MFhncTJyeE9zZWh0UVNxVUNNLUdEa0NPcEc3b3VOM2hpUHBPaE9uTnM3RlM0Qm5TYmhoZkxNanRKRk5oall5WFMyYWNZVFNDeVhUSmdCNlk?oc=5",
+   "source": "https://www.thetraveler.org/",
+   "time": "2026-12-11T17:45:50+00:00"
+  },
+  {
+   "title": "New England Critical Freight Activity Declines 13.5% in November Amid Thanksgiving Holiday and FAA Disruptions",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRjNpRlF2UFh5dGhsalVvV2tORDNEVnZzWGlrT0hpbzFibGdJVUJxc19sS0xiTEhzakdUODY0LUZpdFBGUnlLQnlHbFBLajlodnBHQlVzSlJHb191WXZjUzNaNUh3MEdNVVRXUnRxQW5vV2FRQjFWMnFfbUR1S011Nmh0cDlZeXJHdmYwWHRtdzBVbnlJeUV6ZjN1UWxVOTRKTUE?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2026-12-11T17:30:00+00:00"
+  },
+  {
+   "title": "Wind and Low Clouds Trigger Hundreds of U.S. Flight Delays",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWTFrQndDQ3dZb3ZNTC1nUjg1NGF6UUF3RHkzdGVreEcwTDU0MkxoWWdnak9KSmFqZi1QMXpLWXlWdTdhVGRISGJPc2czZmJXZ0lGc3g2eUNrNTFuNHIzWmR1YWZsTHhjY2RFMTFPVXU1aGJEZVhuNElPN3RBRUxyQmhvZHkxR1FCN24xa3BnSQ?oc=5",
+   "source": "https://www.thetraveler.org/",
+   "time": "2026-12-11T17:00:42+00:00"
+  },
+  {
+   "title": "Were you affected by the MTN network disruption? This is what you will receive as compensation",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPX2gyVmZHR3FROW44U1RQSXBoUEdVSkVNaFpsZ3I3c3MwRElQcGlTUWh5eFpQM0ozazF5Tzc0S1AySFFOcElYNG10b1ZkUmNPdEI4b25lQ3JHbW0wUWdBc1cxWF9TVFc2S3dQaXM3ZUEyQzdSZGZVZ2pOVmVXSGJhQ19ad01meWNvcHZtbzg1R1RhRFd5WURGeGdadnI1aU1IOEJSWmFSQjYyM1JLTERSVzFkbGx5U214cVp0MUhKZUtIZjd6WWVVaGNPMXFGNUg2Ti0xLTBWRHByYnc?oc=5",
+   "source": "Graphic Online",
+   "time": "2026-12-11T16:34:19+00:00"
+  },
+  {
+   "title": "More than 4,000 U.S. flights delayed amid lingering system strains",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWUkxb0xXdnVBaGpvSE9RZmpHTFYzdjFwMjV5Q1EzTTBxcnU5emEzNUJoT0g4UjE2cUVrQjlqM3U3V1hSVTIzYkRSZW55STBtSUtqUXo0ZVljUzRPODQwejZGNkFkeXNWc0d5dlUyWXlmTUg5NlV0MzdDUmZ2ZUZOdHVWd0I1VjloU0hGbVhha2RkY1RWZ1h1X3Bn?oc=5",
+   "source": "https://www.thetraveler.org/",
+   "time": "2026-12-11T16:00:41+00:00"
+  },
+  {
+   "title": "Healix Warns of AI Cyberattacks and Global Travel Disruptions in 2027",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVXhIM2ozSUFfdjk1enNRU01GMzNyZ1lhcENMbDJUTUl4LW9mX3R1Mlc5Q1NPbF90aUlZNVlnV2c3QXN5RzdwbnlTbWVWejFPbkxlQk80Vi03em12S005ZTJOR2N1c2pOQW5BY09uVXM3T0FYbWJVXzljNmplelluamJkQmdTRFZ4OTVHQ3NmMXNmYmp3REhSSk1saEZyWkNuR0JfV184UHo3eWZfV3VsLVZocGV2RmxkbUE?oc=5",
+   "source": "Travel And Tour World",
+   "time": "2026-12-11T15:59:14+00:00"
+  },
+  {
+   "title": "Hundreds of U.S. flights disrupted amid new wave of delays",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ0p6ZG9OVk41VnpPT0syclEzekpHRDdocmpxYk16Y19BdEpxNDJ3SW5CVmhEQWJobDhwdW9HaG16RlRDM2l4Q1lQOVhzdWhsUHVHQnRmNVdGTzBLX0dFZkhUUXpZMnlxQ0J1SXkyMnlRTVo0cUFncmtSQVhma2JXRUpmb19kNU1xTHBQd0o5OA?oc=5",
+   "source": "https://www.thetraveler.org/",
+   "time": "2026-12-11T15:40:41+00:00"
+  },
+  {
+   "title": "MTN directed to compensate prepaid and postpaid customers affected by December 9 outage",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdVM3aGp1UUxRNFN2M2pfSFk5TDZhcVFnV1ZyaWRnSngyTUZfaE9JaHdQQ18weThUMGNEWXpyQlZ5VFBxbW5PQ2JmOEFBQnhObnpaNzFubUhIYjYyT0JvR2xieHpUZjUwM2hWZWNEOFZzZEtxTDg2U1dQOU1EbDhmcEhqS3FzTk5iRy1XQWpuZDF4YXJENzF2OU1PUGZfUlA0ZW5RMXpZN2NEY0lxMVhPSmVRbWNJX0E?oc=5",
+   "source": "MyJoyOnline",
+   "time": "2026-12-11T15:40:15+00:00"
+  },
+  {
+   "title": "MTN outage was caused by a technical malfunction, not a cyberattack \u2013 Sam George",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUDV4RTNkbHF6blYtVHBLOVFtSEd4NkhZdFgxbC11Z0p1djh1V3c2WGRBMUtfQngyOFktZ0J1aTRtTkd5MDZWYlZIVGJfY2V3V19wZXpXeEloOVpyZUgwVU9tSkZLQjIwU3Z3ZV9qb1NtNnBMLU5LUXZJQW5EQWI0MVV1amx6LXVXUGRqRHBUTHlGSWRjWV9mbWRaUVNlUERvbDNzRHE4Y1ZtQQ?oc=5",
+   "source": "MyJoyOnline",
+   "time": "2026-12-11T15:09:58+00:00"
+  },
+  {
+   "title": "Thanksgiving Flights Cut Nearly Half As Storm Triggers Northeast Ground Stops",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdmJuNXVnZHhwUUdBLTFpbnRlaS1kSWhFMEJrb3BmdzlDQ084Z0xUbVlDaTZUa2xrWnY1YXBWZU9ibXdjUU1TckdPNEtMNUVDYWgyV2lpOVQ3MW1lVVZqSEktTUgzUk55cmdFVllPeWNhSGVSalc0bHZhLTNPV2VMTHdKa2Fmei1WcjB5OEFVQ0NuLUExbVY2YXUtZV9mSnlUUFlRdzZPQ1ItZw?oc=5",
+   "source": "https://www.thetraveler.org/",
+   "time": "2026-12-11T15:05:41+00:00"
+  },
+  {
+   "title": "Yampa Valley Regional Airport Warns Winter Travelers of Possible FAA Ground Delay Programs",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyY2Z2YndlZ2lpaGYzcDNCQXdDVkRHWUVvUjduckZDWXY4YmE5LTBpT0VpM2tBUExkN25ibWozT0p5LXhBUVctOHFaU2x0WTFSLWNjd2tpWncwWThxNGVCbFBjNllTZUNnTUN3N3JobGE3N1k?oc=5",
+   "source": "Avi-Go",
+   "time": "2026-12-11T14:59:39+00:00"
+  },
+  {
+   "title": "Donald Trump Isn\u2019t Concerned About Mass Outages, Says \u2018It\u2019s Life\u2019 in Shocking New Response",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XUDlHdWI3UVhMTG5WazA4UEhWeFlOT0M2N1B1ZGFyWDFEZFFWaU1kN2JVWndjVGpuZ3d6T1RfTVU5QlRRWnRudDMzU1M1dw?oc=5",
+   "source": "IMDb",
+   "time": "2026-12-11T14:15:57+00:00"
+  },
+  {
+   "title": "United Airlines briefly has 'systemwide' disruption to departing flights",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUVZyN2R0UTkxamlYbkVMdm5hTmg3MWxXcXRYRHNKZWJtUzBNdVlpRXh1MDJncVp2WldRY2NaYTdvX3ZYX0Q3SjBkUVBTcGJ4cERRekVSSERDS2xCODBoUldYUERKQ0pmU01UbWktQVlUZzRjZGhZS3lFdFIxeWpGZHJsejNSdjhGR3oyWl9HM0o2X2xMN2lBa3BsUnBGRy1YLVdFQVBmNmrSAa4BQVVfeXFMUDQ1R0UtRDJDVmxZUEJ4eTZQang4VUZ6WXFKV1dIdWJMYlMtZUtRSExQSXFGWU45SFl3Tm9QbktJbS14cklZTUpjZnFuNlZGYTcxREZzcUducTRhT0NnTURaZW1lUmtmUnh0SW9lTW9OZEMtdGtRNzlpWlVKNWp5QjdPdzF1R0RBYnJzX3dUTnV5WW1FMEY4bjBnUHVPRUtkazlrTzBjc3hXQTZEZUZR?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-11T13:11:22+00:00"
+  },
+  {
+   "title": "Air France and Transavia crews file Christmas strike notice in France",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNczJ6MUZfd3p4N1VGVnFseEV4SnBDQXdWalVPd0hoM2NERWhoOFY5VEZrcGdwSm8zTjdpbkxWU0o0V2RWbWVZX3pyWDVCalNtQUJlYnNHQ3plenB0TjFndzZ5bXVhaVE1U1J5cUxlVUJvaWQ4STUyd19BbkFnV0U3RjMtUkJNNXl2SEMwdTJrZHo0b1BOOUJnb3NQM200dTQ?oc=5",
+   "source": "https://www.thetraveler.org/",
+   "time": "2026-12-11T13:00:41+00:00"
+  },
+  {
+   "title": "Flight Delayed or Canceled? What Travelers Are Legally Owed in 2026",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYzl6RFRMd0FSQnZBdGNqZ3ZYcm9tbWxNeWhYaEdQbzhoV2JiRWFDTGUwWXV1XzB1ekY1Qmx0X19TYjJDRmpUeDRhSTFvR0dZZU9iX1FtWUtGXzlObzYwbUhGU1A4TkJiTlZGV1NYT18wNGY2VXBPV3VqQklLRGNGNGZLVU1jWWdpWEM4eEt3UTdKdzJEMzRtZlJ6NA?oc=5",
+   "source": "https://www.thetraveler.org/",
+   "time": "2026-12-11T12:15:41+00:00"
+  },
+  {
+   "title": "Could Cyprus withstand a major cyberattack?",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMmpXVWhVa0lxaFE1WVVmQlNwMjBwbUtrQVcyNjhuazByZ0xsRXoxd2VaMVkzQ1V2dzh5RG1jbVlSOUZac2RuazM3ZGhmNTEyQ09XOTJoeDRNaXZxMUdWaGlIOTQyZWh1cXdVc01VWUdkOWhwcmN0VmhMc0tvRkxhLXA2UQ?oc=5",
+   "source": "Cyprus Mail",
+   "time": "2026-12-11T11:43:00+00:00"
+  }
+ ],
+ "errors": []
+}
