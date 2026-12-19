@@ -1,0 +1,295 @@
+{
+ "generated": "2026-12-19T09:11:21+00:00",
+ "assessment": {
+  "level": "elevated",
+  "headline": "6 ground delay program(s)/closure(s)"
+ },
+ "faa": {
+  "updated": "Sat Dec 19 09:10:37 2026 GMT",
+  "ground_stops": [],
+  "ground_delays": [],
+  "delays": [],
+  "closures": [
+   {
+    "airport": "SNA",
+    "reason": "!SNA 12/045 SNA AD AP CLSD 2612190700-2612191415",
+    "start": "Dec 19 at 07:00 UTC.",
+    "reopen": "Dec 19 at 14:15 UTC."
+   },
+   {
+    "airport": "LAX",
+    "reason": "!LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
+    "start": "May 27 at 18:26 UTC.",
+    "reopen": "May 28 at 16:00 UTC."
+   },
+   {
+    "airport": "HNL",
+    "reason": "!HNL 11/427 HNL AD AP CLSD TO V-22 VTOL 2611261248-2712291800",
+    "start": "Nov 26 at 12:48 UTC.",
+    "reopen": "Dec 29 at 18:00 UTC."
+   },
+   {
+    "airport": "SAN",
+    "reason": "!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800",
+    "start": "Oct 01 at 16:33 UTC.",
+    "reopen": "Jan 01 at 08:00 UTC."
+   },
+   {
+    "airport": "LAS",
+    "reason": "!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
+    "start": "Oct 28 at 19:26 UTC.",
+    "reopen": "Jan 27 at 23:00 UTC."
+   },
+   {
+    "airport": "HNL",
+    "reason": "!HNL 11/428 HNL AD AP CLSD TO F-35 VTOL 2611261248-2712291800",
+    "start": "Nov 26 at 12:48 UTC.",
+    "reopen": "Dec 29 at 18:00 UTC."
+   }
+  ],
+  "other": []
+ },
+ "news": [
+  {
+   "title": "TRACON radar outage triggers LAX ground stop delaying hundreds of flights",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSHdVOVc5UzNhQUxEY1F2RWNTSjVBOTk0dlZjTDBaWlNsN0otczYtVmtmLVV2NTltQUhudjd1MTFiTE0zRzdUXzVsbzdOY2lsQWJ2QnBYQVlLUUYxbzNxYzFnaG5NWGFycHliak1hQ1ozTmpFVmVLNzllaFIxSThPMC10R0hXRWFGRjczLXF6Ty15MWlnZm13bzVkaGhoT3RNYWlVeVQtTG9rOHljOVBZ?oc=5",
+   "source": "airlive",
+   "time": "2026-12-19T08:45:15+00:00"
+  },
+  {
+   "title": "FAA Grounds Flights At Los Angeles Airport Following Radar Outage",
+   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPbGlEMDZPc2pYTVk2Z3dYODJLV1pxa0dvN2d5TlhkUVVmc3owR2k4LTUxRjc4T1BnWU53eFZXYXEtVFNKdmJFU0oxYzA4ZTFMUDNXZ1V6NWd5ek42VW4yYWJSeW9pWWtmcXZ1X05QMWtEMWhGN3c1YWFoanc0VUNxazlabHlqVVh5MWYyOWRsV2xnSE5QTUFyYVNZOWtjb3o4WlNOcEpxZGVxS2NNdk5Sb0l4OXdoVTJXLUVJUWtKa1BrbFVUUWNsYW9fR3hhSmZMbFdZNHFsRExQc1pxU1l5SXg4dFpOMWpkTTl4bjVtcXFpMS10UmV3eEZpQ25VeHlIVDkwVUdzaUxUazBlUzdkam5iQ0p5dzg0ejVuT3Z0SUdPeF9sVDZUT0Qxc043RHkzazIyMGlCT0phSVZSY3VQSw?oc=5",
+   "source": "BusinessToday Malaysia",
+   "time": "2026-12-19T08:31:44+00:00"
+  },
+  {
+   "title": "FAA briefly grounds some flights at Los Angeles airport after radar outage amid holiday travel rush",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNUZ4QkkwbTl0ZlVWLXpnWDU3b0EyNDBDZGMzTUZzSTd3d0h0cEw2QnkyYmNOQnBJQWw1NUJfQndUZE95ci1yOWNLUjRERS0wc1l6Ym1IQVdCLWdDclY1VFZnNllwZ0FIVVRvNy01b2FEY0lEYjlGMDk1ZjUySjVta252SFJpU1JfQjFEU3ZrNXduQWZWQ0k3bm00bllCdGlpTEtNN0UzT05Ec2hET1ZER1JuVVBvVk95blFMVVhYc2NXd3FMLXczREJMajVxaTZhdzBJLXpiYmo4d2xwS0xpLWw1TmsydEI5QUNZ?oc=5",
+   "source": "CNBC TV18",
+   "time": "2026-12-19T08:27:05+00:00"
+  },
+  {
+   "title": "FAA imposes ground stop at Los Angeles airport over radar outage, World News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWGo2MFFISGE4WTNabWp4MW1TOGN0U3p1MlRIS1ZKRXNJTUV5ZG9jTGRURmsyYlJBRjlUNlBXODZNb2FQTmVPa2JwTXBNQ1dRSlNUNTNvVk5XdldyQUpGMW5wM3RhTzZiRmdmRmk0dWx6cVRPazY4WHVhZFMtZi14Umd4d1hERC1kbjhlU3dqaUtkTTR2WUE?oc=5",
+   "source": "AsiaOne.com",
+   "time": "2026-12-19T07:26:20+00:00"
+  },
+  {
+   "title": "FAA lifts partial ground stop at LAX",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWYzend2YjhTYm5wVUlLX2RkSzhhaGVpMGtmVktfWllIRTZncDVnWkprTFBPeE54VE5QamJwWkdDQWxEbUU3S05RcjczeXc1TkNESUswMWlSdFpUZU04cWdDVXBsRW1nckl1TnVVeG1JRXJJcEdiNm1sb2JENkJrV1FFTlZ3RTE0ajJlak1hZ1ZtNmlhbG5N0gGfAUFVX3lxTE9mREt4VjFmTUo2cUQxam9KVmhtUlAtaEZ6b2RxOWZZaU5EWjQtTWRXTlkxazVNT0FUaE1pNk5ON1dBS0FOeHphWWpETzc0LUpKdVpxODk3LThJZFBCdUF1b0laVXNaV3ZnRUNWQnlydUVuNi1EMjkxcnN4NnVYemNpWTF0d2NsXzNLalhrdHJ3X0tJZnNZMVFUQWp6M3AtVQ?oc=5",
+   "source": "NBC Los Angeles",
+   "time": "2026-12-19T07:15:01+00:00"
+  },
+  {
+   "title": "LAX ground stop: Partial radar outage prompts FAA to issue brief ground stop at Los Angeles International Airport",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU3RFN3M1cVBMVnNrV1dBMDJaWUVZdXBRWmxPVnd4NlpFZVhUdVpheGxfbXpYYnExTElDakgwY0NwbW9kSmtNdGltemd6TjRNdHFYMHo1T2hWaG0xWWpMZ2xSd085eExEUE9qOTF4U1R6ME1TbjJ1OVZQZm1SQWVvMXN0QTNFaVMwX1hrZ3VIOS1CV1JrUnIyM2s2Q2JjeXhPX2ZWWTVMR3FjcEpJVVdLZTNZQVAyZ0xSQnhBRtIBwgFBVV95cUxNTnc2TDNJUVd4UUN6YWl1Y1I3ejJqU3Y3aExicDRVN2NqZXNmRXNDSzJTNUJHeUFyYVl4WlJyTkdhRjAxV3B1bmpueEdYekVQSnBRQ1Zta05PekJSdEoyclhnSzA1eXRxQk5tdkl4OEtldkpSMUVUOG9TOFR3RDcxVlFoM1RZSlRSOXlvNEh6NmZKOXRWMHVCeDEyV2JlSV9VWmQ5RGFlNTgzTEcwZDFHZTZxN2JhZWcyX3ltM3MwZm83QQ?oc=5",
+   "source": "ABC7 Los Angeles",
+   "time": "2026-12-19T05:42:34+00:00"
+  },
+  {
+   "title": "US aviation hit by another outage? FAA orders ground stop at Los Angeles Airport amid holiday rush",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeVhERUtDY29NUzZmRXVmTmp4eW5MdXQ4dGpYQ0U3c1h6aUJmTU13VDV0V3pLVkJmbHQyQXdRTHhkd2VqVmYwNzlEV2REenptaEVtVXpRbm1mTXBTZFI5b2VHczlkN3hnSDBCd2VyUVE4MGlxMGQ5WDJWbjFVb0lzNmtFVVJVck56NDVIWUFXV1JPbmRsenZBdnh4U0tYWktfU2swb25mYXBHcjl5Ql9vanBDWHNpYVNyNzZMNXFhWGpLNE1jVzdySWh3T1d2OWdOSlBLWTB6QU7SAd4BQVVfeXFMTVl4alhweWFKZXlQdG15ZFRTdlkxTFJ3WG9SRnh5MUNuWnpKbkxZV1NPckJZUm4xR0JPUmVBWFFMOFdSVVNrbkZMazB4RGFTUm83eFQyWVRvYnlsZlItTFE0U3luWkFBX25VX1Z4ZklETXlKT09QeWZWRHIxUk1EUENwUlBLbGtkNmRQNlBNMVE4ZXFtTVNYWnhUczY2RngtUzloX3ZHSzhJemJyMVB5LXBwdkl5NGhlT0RFZDRpV0E4MUx3M0FSb1pIZFNDZ2pBRGszRjR0MGFtSks5UkxB?oc=5",
+   "source": "WION",
+   "time": "2026-12-19T05:36:00+00:00"
+  },
+  {
+   "title": "What is SoCal TRACON, the radar center behind the LAX ground stop? It has failed before",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaWtSZGd6ZmgzNWVJS2phQkVaQTFqSDd3bWRmRl9GMkN1OThLU3RWQzJabUxvTGF1TlZZTm5vMjM0ZHkxOFlsYmNDU0QtQ1NxX0MyQW1sS0I0aHZhX3BKaHBSdEhFUXlHcFY1NGRfRUZUOGdUaFhsUUtRUmxheWgzUDFya1E2ckI3Tmk0aG5UQV83QjVhYVl6RUZpUldnQ29IWTQza3FxVDJ6RFQ1V1E?oc=5",
+   "source": "Nacionale",
+   "time": "2026-12-19T05:31:46+00:00"
+  },
+  {
+   "title": "FAA officials push to let AI direct high-altitude flights, with controllers as the exception",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdTc4cUFrRXUzaThyUXE5YmlnU2MxNTRyT0Z0LW5Fa28zQ1JHcnVxYTJIZVFrb2NpcXJqWXY5a2dwNW5MV1M0MGhhR1V1VDNmVXpvZVJyeUxNUG1sQ2ZzYXhEbmVESHNXYXh6S01vZEd6anh1SzJERUc1d3EwYzZfY0l5N0RmODlNTUhHWVZ4c1FoakFEeVp6RnFSd2FjZFhnbmxBRkdRRzlveFREWUNyQktVeWtPN3RGZzR2M2dybHlPWkNTRkdtZ2pR?oc=5",
+   "source": "Business Upturn",
+   "time": "2026-12-19T05:10:25+00:00"
+  },
+  {
+   "title": "Worst of the Year: Panel Ranks Nicky Hilton\u2019s Lobster Salad Saga, FAA Ground Stop, Deadly Winter Storm, and Democrats' 'Lawyer Up' Threat",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVThsUEZhS1IwbFlzdkxlNFlENDlJa1BEQUEwc0NDUmw4b0w1QnZUYTVXb0NFenhXQ0ZNMjhCX2R2R1h6czlPY184VjRzczVTWWRSWUg4dVdibWxJSnFMbGg3Uk9zMGhmWG9GbTZMYndLWXM3czRicWg5WFNjVmJHbHUyZXRBSzd3SHc3WVJFdXJuSC0wcWdleVZnT3RUWHZnb3RTaU5aVFNsWkhibkdZNXNTRk9yb2Z3TFNldFF0X2Y1ZXFUV3gwaGVNOGdmanUweUdHRG1GaGpRVnNEVnZVQmY5cEgxR1pRUF9XOUxmVkxCX3hMYndDbDJvb0FwSVE?oc=5",
+   "source": "NTD News",
+   "time": "2026-12-19T04:55:54+00:00"
+  },
+  {
+   "title": "FAA issues ground stop at LAX amid busy holiday travel",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XUENpci16dmNiRThIYWJESG4wc19WWjFDWGJMeklRelBJRUFnTFFybjZUQjg3MVN2UVktNjl5T3NOanVlMkxvX1lnbWZlY3FadWU4ajA5VFF1dFlO0gFiQVVfeXFMUDVwZXZvWFM0QmdoWmsxYmRzWTd3WlN6MjcyTjNSTlZKX3RmUDlGVFd3SVRnZHNwekdqaEJ6bUxnbHNkcEFKUnRJRE1hOUlkZDRxeFBlNkdyRGc1WHBlTkUtWGc?oc=5",
+   "source": "FOX 11 Los Angeles",
+   "time": "2026-12-19T04:35:44+00:00"
+  },
+  {
+   "title": "FAA lifts partial ground stop at LAX after reported radar issue",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONTU1X1RJRnhSamVCc1pNY3pSOExoeUxEcDlKS1A5S1NEenFRVl8taXgyUkQtY3lQcUFXcHpkS09VSmhBR3lfTUNndmsxMkFma1V1U1NMMUZ6RlZud20wRUFTZDlIYkxNQ2ZYNEVybDlfMW9YZVdKRk00cVBiYVhTY1BSZnFKakVRNUhlZDBKVkVpTkdHOVh6Q2xxYVY5OEhwcEl6UF9FZkE0aGlBQnNrWnAxQ2lPZw?oc=5",
+   "source": "Los Angeles Times",
+   "time": "2026-12-19T04:29:00+00:00"
+  },
+  {
+   "title": "FAA imposes ground stop at Los Angeles Airport after Radar glitch, warns of flight delays",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPX3l5UExWdGs1cjQ2Yzc5NklFQUFjUGpiU2tkVDFxcDRoZGUzdXVwbVZGVWZGejNacVB4U2xEWVVDNFFnYnpLeWhqb2k5cURHbXpVWVpqLW9McEVlbFJoOHRNYmN2UzVzSTM2MXZkREN1RGZXcFI3SnI1TGl6OTI4VEhKb0hMWG9iNTdWWDh0UmNPVUJpSTJ5cXBmNjM3NkNWdG44emNuZ3M5QUFGWlhaX3V4cTdlRkF5VTg0M2s2RVVqaGVCaUHSAcoBQVVfeXFMTXNMSUk2THJJWGhKQ1p0cEgtQU9NRzM5aUtMZXpMcDFYeHdiYzZ2SHdnYWNDc1FKT2ZLWHJtS3pSczYzTEh0TEFlcmtMa2diNVpzcW4weElydU83blN2YWRPWGphUXhZNlFoRWhHaE9PdmVEWk96dkVfZFFVNGY5MUUtN1pQZ0kwcmlmWXpBSEU2NE5RVTVqU0tJUi10d0g1RWFMWFk0cFJfNXB3UTZCU1JVTWNfWmgySUtoMlRZeDdBNjhYdGY5ZFVLUQ?oc=5",
+   "source": "News24Online",
+   "time": "2026-12-19T04:28:56+00:00"
+  },
+  {
+   "title": "Is the LAX ground stop over? Yes, it was lifted after about an hour; the radar outage's cause is unknown",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTUlNd0FtN0Z5eVJBTDY1TncwQjE3WWYyYXdDR1YtYUlxS09JcE9kd01oeXVNYnlMZEpmRXk5QjliY3BpS2JSRm9nTElMZE10bzdKakxOMHhmR0ozWkQ3R2prX1N3SF83czk5cHlDTkxLdzJzUy1CcDNtaUJQVUNuQm1Od19Ud0pjblNvazdsb2VGcFhqM21OUmVDLWlFTHY1?oc=5",
+   "source": "Nacionale",
+   "time": "2026-12-19T04:25:00+00:00"
+  },
+  {
+   "title": "FAA officials privately push for AI to take some air traffic control duties, NYT reports",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ3hfRXZIWkxjZkc2R3c4aERUdVowcVBPRlhLVVZ5NVNHM0diYl9MX1RfcmtwNnZEMkFTYkRkX2RENTVxSFRDaG03dEJQeXNnc3RxTTI0TVZ1ZS1JWjQ3YWxiUTF0NFFHV3RDZUNIa2hnWV9nNEVhRmttV0xUcDh3NlUwRm5SVGU4Y2hISS1pczcyNlFjQlZINFJvODZ3U2hTWWVZaFB3SmhJS3NpcUxZaGxCUTE3a1E?oc=5",
+   "source": "WHBL News",
+   "time": "2026-12-19T04:07:53+00:00"
+  },
+  {
+   "title": "FAA imposes ground stop at Los Angeles airport over radar outage By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcmJJQWJDNWt2MFdzckdMa3NxMi1jMjFNNFdQMFprX08zSlB0ekVWVHpXY29UNTRlaTY1S056aGhkaHRaZmh6V0ozbzJWNEdhRUdnQWI0R3dBNW5BSGE3aEN4WXJtQ012SmRQd1JkaVdJM3o4QTBwZ3ZlaWpuZ2Z4NHVJVi1jejBRdldSbl9NT19rbXlJSlR4cWcwM0hKcUowM1FCYmZzekdoWmNOVmhjWGdZYU0?oc=5",
+   "source": "Investing.com",
+   "time": "2026-12-19T04:01:51+00:00"
+  },
+  {
+   "title": "FAA Grounds Flights at LAX After Partial Radar Outage",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sQXQySG8tV3hFNkdnbmktVVVsQXRYNUMtRkdIZnFBbjVPakkwT2k5eW01X01ES1hPeHl0Z1pKaElocGN5b203bEV0UUlRVmx3VEQwRS1vWWN5U3F1SUQ3RVk5TW13b1VGMWZn?oc=5",
+   "source": "Limapagi",
+   "time": "2026-12-19T03:39:10+00:00"
+  },
+  {
+   "title": "Radar outage prompts ground stop at Los Angeles Airport",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84SmI2bWhaR0M2anZrR3RNQWhLQWdYOXoxYzkyQUNnNVRBWk13Ui1Nc0R4ZTdTNlc1N08ta3d5NEl0Uzg2RjRHTnhuTDVSQXNOZGdkTEJSSGdBSHBneUlQczl1UHQ?oc=5",
+   "source": "Daijiworld",
+   "time": "2026-12-19T03:38:32+00:00"
+  },
+  {
+   "title": "Los Angeles International Airport Faces Ground Stop After Radar Outage",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM0R5LW8wcW0zWF9iT3UzRFpNbXpPczNrcHJnbnJlWnd5amFHbTA0YzFSMTdNamI2N1Ntb3Eyb3NWcm01dnRoa18xYW1RLTNERkE4bnZqOVRkMzJBWHduVlJlMTI5ODFiUmd6TWxUYVV0Rmg0WEhmck5UdUE4OGkteWpVX280STd5ekFRVjRLc2lQRF9DbHdUdHpXdjViOXpUVTFjSnVKN1VXZzA?oc=5",
+   "source": "News Mobile",
+   "time": "2026-12-19T03:37:08+00:00"
+  },
+  {
+   "title": "FAA Grounds Flights at Los Angeles Airport After Partial Radar Outage",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM05uOTRJVWdmZFQ0YzM2ZlZhN3QtZzBPa2RIcUdqc3p2b1VMUmIzNHQ2S3BKSzZMRDlhWXZFWDN4amVnaFdVTk10Vk9OVDdUUzZzOHBsM3RiY2ZlLWxOLVZjQmt2RXVHSmVxOGpMdkp3dC0tbzZDUi1NR05ZYVdxbV9pSDJqcnBoNTlKX0NrTG8zQQ?oc=5",
+   "source": "gadget.qoo10.co.id",
+   "time": "2026-12-19T03:31:37+00:00"
+  },
+  {
+   "title": "FAA Grounds Flights at Los Angeles Airport Over Radar Outage",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VUENRNnh6MTZNa1MtRWlURHZoeTFzTzBTTXFGeExFdFRxSlhVd0N2QWVjTl9EUmxwMDhiencxQTR3Z0lwRnNVZEgyRUNoNnFWejZDTTZ5Zy1PQlR4cE1palp5Tng?oc=5",
+   "source": "cwibc.co.id",
+   "time": "2026-12-19T03:30:04+00:00"
+  },
+  {
+   "title": "LAX passengers in chaos as radar outage sparks groundstop, delays",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPak01OXNHdWhFQld2bGFNTUNDWG5vV3dlY1J3MFRjbGtiMXZwbndVNm9uMktxUkk4blZrNlNaNVNuNk9wbE5VdnJVeThrSGs3RmxHVGdhNXRvSFJoUmV4cDI5RzhMaGVXWkJQWlo5TkxXUDhqbXhUMERkWmJlV3dweXhpRzFUYl96WXZDSm1rSEc1OXFVajc0M09wX3BMQQ?oc=5",
+   "source": "New York Post",
+   "time": "2026-12-19T03:27:00+00:00"
+  },
+  {
+   "title": "Friday LAX flyers left hanging in chaos after partial radar outage",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN0ExbnhYd3pmellXajdaYW9lVE0zcm5laUtFcGxNcThMalA4SUUxUnJoaUtNT0lhN2VlQlJuNXFEbm5MUjVUa2JtYUl4VXZJdFZjVW1NaVNhRFVWVFByNW93Mlh6UXJZX29zWVZVSVRmVW1KUnF0dENPNV9VVHlPVFlheUZBMEI2SWUwMXg1d3IwbUdjQjBQN20zRnptWHBFMHNOSHdTNHpZTWRpclhId09pQTRqX3BlWjdGRGxDZENwdlYwUVM3Ynl3NnJkSE9vbWM4?oc=5",
+   "source": "New York Post",
+   "time": "2026-12-19T03:27:00+00:00"
+  },
+  {
+   "title": "Ground stop at Los Angeles airport declared by FAA over radar outage | Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUFphWXVxNVpyYmRmbzJMR3dlOVFKNnhvaWl4VjlHRzlwa3hoUW0yQWpIUWVMUmdSNU9rbDFSRXR6ZDdNMElCWkk2WnAxWW4teXJsX2JnVzBUdUJuY3N2QXFIb002SDBWNU9qYW9LMFA2ckJuQnFfdXdKSHJYY0tGbW9pM0xHeGFSM2dJc09SSEcyTGhJcUk5MzlycXp6ZUdwNE02cjB1R2d1aEdraEZzTE93S1FxOFFnTkhDaVlrSHFvX3pEM1lwbFdmSGlUcGlzZ09KYWZR0gHbAUFVX3lxTE1Gd2g4VWF6VVB2clFfWFZQRmQxQktpdFBxOXRUZFBmU2tTdE1lb0V4MXJ5QlpIUFAtdFBJcGtDVkkzT1hVYXBHUHY5R2lGT0pIZHNFWE9wNndGWnJ4THhGRDZ5cW9kU1NLNzRGQlNJSXdWMTVkdEZES21jTHlWaU9mZWRWaUJ3TzRra3h6WnpzZWx3d1FhOHJQOFFsZGE4ZUFLdG1oU0xUT3VIU3IwSjBfNXBwa1lFSm84eGlVU2xrZkc0M3hPX25SajNqWktCcUdVVHVwV0JQNnQxWQ?oc=5",
+   "source": "Hindustan Times",
+   "time": "2026-12-19T03:25:40+00:00"
+  },
+  {
+   "title": "FAA issues partial ground stop for LAX due to equipment outage",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbHJXTDhfUWRhSmotWDJPQUtIaVlHeWcySGNOMGc2NFpXaWdPSFA0Q1Y1LTBfUmlHbVZBODhvZExxRnozOVJvT3Rkel80a2kxUU9BdzNubXY4bHlGMVp5VHk3RnF6ZjZBZ1A1czFoVmxyOTkzQ1hXYmlWdEVwaUNQQTQ3UGFXSTloOExpOERxUdIBlwFBVV95cUxPNDJCNTlTcUtqXy1iVjF4OHZvZV85NVhfbnNnS202MmtFbjJGUGhRaUlGSDBmRUE2NVJCTThRa3BNSm9SMEY2MjZDQUxYNjI0T3JDWm1mMzhOV3BUVGlzYUNxMElvN2Q5UlluQ2w4M0RITUVfM28tVjMyelp6c1ZiVXZnMThjbDdHZUg3d0h6Y1RqcXpXNlJV?oc=5",
+   "source": "NBC Los Angeles",
+   "time": "2026-12-19T03:24:46+00:00"
+  },
+  {
+   "title": "Ground stop issued at LAX due to equipment outage, FAA says",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTTBvSnRhRFpXTWZqYkh4ZFBmVmVOcllLQnRCTThYYndWTGk2Ti1yUzBwSHd2d0Y0VmRnQTdOb0RyT1RyV0JsVXZWOS03dXRtaTV5N3VNcnVoUHlkQkt0cFFoeEpaRDZuMG10RWZ1SWFOSlp5M05Bc3BWTTdDR2hIbEhIQ1BMS3YyTmNFWVdFYXpaOHdoVFlHamZpUTVMUkxZS1E?oc=5",
+   "source": "CBS News",
+   "time": "2026-12-19T03:12:00+00:00"
+  },
+  {
+   "title": "Flight Operations Halted At Los Angeles Airport After Radar Outage",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLVJTZXIwMzlEMEpnelZ1QTNXVG9aSmhUenpuMGx2Rno1X3VXeXdJU0VlcDlmeDBuaDRqaEdzNUFUQ3ZkUldWVUN0aHRKS0Z6dkJ4SkY4aVZEWFdPYnpSZl91djJ4UGNMM3E0Z01XUmRBdGhjVnBRMElKU1dkMmJUdTVIVlhhZVU5NlFVMmFTdVdIWXpIYnhqWTJCMXoxLTg0UHJ6Z3lyVk1kU0JFdXhFMGhkaHBPMkxKaGNBcC1ucklyWUJsXzJWeFdn0gHPAUFVX3lxTFB5Wk84bE00S3NLWnR6aEp4NG5RWEdYbWRqM2hhZkQ2OGxpeVp5cTJfZzBYNnF1UUZsRy1IVEZzeWtKVk5Zd3ctSS1jc3k2eWNYT2JRdHJDZnZjTFVyb1NDaVhrdE1kSUtvZ0xYeURuaUxuZFY1S0xoNExqbzBpWngtLVhpcGlrNzl2WVBhbFJ2VElWQ0ZBZl9aUXRLSjhoRk1aTGliVklPamdsN0VQTC15UE42aU9BUi04ZEJWMlc2MzIzVWdmYU41Z1ltTnc5Zw?oc=5",
+   "source": "Times Now",
+   "time": "2026-12-19T03:08:39+00:00"
+  },
+  {
+   "title": "Duffy says FAA is making \u2018significant oversight changes\u2019 after nationwide ground stop",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qZEN5V1Q0Rk9TZ0R6NlllYnNqWnBoNU1nQ1pLb2ZNRG1feW9nLV9qc2ViT2pVTDlFNS11eDViNnVkb1lLbVp5TXlJWGU5dHpvM3c?oc=5",
+   "source": "Digg",
+   "time": "2026-12-19T02:54:38+00:00"
+  },
+  {
+   "title": "Outage causes ground stop at LA airport",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ2g4bjdWLV92S0UxRk9xcjFtSUplOVhVME5aOVpqNXR3X0tjMmdFbC13cWVDY1FvX2ROb2UxTnlnc3pwUmc2Rzl6VDF2ZGpQOWd0WjQtSlphWnd5dWVYaXdPdWI1VlZxak05NHVfYUNCaVd6cHRxNGdpTHRCSjlRWHZYZk9FMlR2YWtOMw?oc=5",
+   "source": "Breakingthenews.net",
+   "time": "2026-12-19T02:50:00+00:00"
+  },
+  {
+   "title": "FAA Issues Ground Stop at LAX Amid Partial Radar Failure",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaURGeUJtRjMzR3NJU09FbzFKZDk2UFlXcDAxOHpNMW5kejZIYjdfQ3JCSG84YWItQkpxNlRxaVZTcGNCVWVJbTg4Y3puWHBKODZrMWdmcUFQMWgtZ3RvX2hvODhWMUFGVjZkOTZjQnJvemlPZ2RxbXAxdUUwck8yUENpbGdkODVpa19pMWZpUkZkT0FWcXFkM09hR1hGdw?oc=5",
+   "source": "cedarnews.net",
+   "time": "2026-12-19T02:49:20+00:00"
+  },
+  {
+   "title": "All flights grounded at Los Angeles airport after radar glitch",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVEpiVC1LV0NFZVUtZzRxZXg0VXZjRWY3dkxGVnotUHE0bmtycDdmdFIzeHl1blBtaUxSZzY5VHlzU0ZRMDIxZU1BOXVQenk1aV9Nc28yUTB4TkFtckNzYm1weE1Xc0hTSFlydjN2NFdUX3RSRG5FYWtrU1RvZjNfSjRyaHhUQ1BGQzRxSG81OWZDZl85NGc4UGs3ZU9TUGtvMHZ3dkhJR0NtSDNQbm9NbjUzVHFyUk1oSExvZEMzd2tBTVZuMmx3ZFcyVjB0UdIB0wFBVV95cUxPR0N2a2ItaFJEbFBndm9Xbi1HVjFWMmFLelZDTEhqcTdHWEQ2VTVJNHVmQzZpajRybXNjMC1mcXNjRktIUVVscVZCNng4aXFxbXJyU29tbmRmYVJrQ3prTHZkUWlIQUNxVkZBRVpBRUN1NUxkdEhaTkFJTWRiempYZ3pVT2VpOVVyNUdXdENkMWZydjR4M19WOHZoTHZpZ0c0dnNualg2QUVoZzVLOEQ3Sm5jVnotZ2JTWkVlWnh5Z3A2eWlmaTJVVy1seEk5MFF0Zk4w?oc=5",
+   "source": "The Times of India",
+   "time": "2026-12-19T02:46:00+00:00"
+  },
+  {
+   "title": "FAA imposes ground stop at Los Angeles airport over radar outage",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
+   "source": "Reuters",
+   "time": "2026-12-19T02:34:43+00:00"
+  },
+  {
+   "title": "FAA's AI software could lead to fatal crashes, whistleblower warns",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5weHVnQnQ1MjQ2TG5CeTZMRXBvMEhMX1hIYkpkcG9scDhtWGpTYzlaM2Zoc2N5cE5WSG9rRnNrNE9Cb21WUmtHbDFpSkNqOHJsbUlQeEdvb25uM0VJMkVhQmVEWTAzS2hkQmc?oc=5",
+   "source": "Mashable",
+   "time": "2026-12-19T00:36:42+00:00"
+  },
+  {
+   "title": "FAA investigates Amarillo radar site after data disruption triggers nationwide ground stop",
+   "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQVE9uUU1TamM1engwYzNvbmt2Ni1EZjNPQzJ2NkNIeXJtLWZVbUszQmF1d08zNXozYjlFQURrQkJrUTJlR1dNazhjVGp0Q0ZmdE9XdzAyNnBJaS12V1BUdnRiVkxpNTZsQU5pRElkUi1Dbi1pc0NKREJyQTZsZ1diSHNtdnRsQ04zZjc4NXNnVjJ6LU9sX2l2NFVYWjJpZ3E0YTY5QnF1MjhaakhSM3dudVk3VlpMX0V1QWk2OFpfZ0xHUkZqS2tkcWNDQXFlejN4S2ZpTFl1WktOR0dUVUhRTjdyTzFPaElBdDdwZkpoN1JYYWdlMTdBX0lWUUZSQWN0WlhSSmVULTBxR284MV9WYm5idGgzYnl4My1lUEVYcmVxLW1mUHJyemd0UzBDT1kybFZNZTJqVGVyd3VmcXhSMWJkaVdGem5rTkhrTkdiTU5McThEMzlkTUZmOTBkaDktenREN01BM1F2eEdaT0E?oc=5",
+   "source": "KVII",
+   "time": "2026-12-18T23:21:33+00:00"
+  },
+  {
+   "title": "Key Highlights: FAA Faces Whistleblower Safety Warning Over AI-Powered SMART System",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTlNGY1hNUzlLb3h6RU9pSEdtYXlaWU9RaElOVlBCR3BWVU1ZNXZ1WHpHQmlVUGpYMW9lNzRMdWRhNENHdVNWSE8wS2NBdEhEcXZ6LUhOd3pvaFRnV0IyM29fQXh3aHdKTjlhejU4d0I4QWhMcWtiMFViWkt3Y3FmRTJHSlZoYmZ0RVlDOWFieXV6T2lwVVpDSWVjT0ZpMXhJZWl1TlpNeGUtMzFWNEpFWnROSFQ5QUhZSDNidTBnSXRfNHFmLWJBRUlZcHdic3U4M3JXRS1KaUFLWGNhUk53S3ZyZlIwOC1vX0VoYQ?oc=5",
+   "source": "FL360aero",
+   "time": "2026-12-18T22:55:16+00:00"
+  },
+  {
+   "title": "Record Holiday Air Travel Expected Amid FAA Changes",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ3JlVk1KMDl2T1FOeHVuclpJLWFwNWNKYS1wMzE3RkNXaF9raGtfMTRzTG9CYW9kNklBczhWOG1ZWXpKU1VPMG9RN1dhZDhwd3R2UVhkNGtRZWNwTl9WREN3amh3ekVyQzlHdUROVXR6QUkwWmJNdTdsaTBvSkNibVZCNjZIQQ?oc=5",
+   "source": "Newsmax",
+   "time": "2026-12-18T22:19:36+00:00"
+  },
+  {
+   "title": "Fort Lauderdale airport runways flood as 6 inches of rain fall in 2 hours",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFdSWjkyQXhKZlctOW03b0Z3X1JtVTBmTGt0OGJBeFRaQkdFY2I1SHJ2WUcwM1RlazVBWGhfQ0dhOTdrUFJ2ZGFXUk45VXJRSWpzR05wU25uSUNCbDJKcmlacHpWdUc5Rk5Xekc4MFFrZXd6VVZ5WWZIRjNGaTlRRFBNc2dMaW5BYV9hXzRXZXc3djBoRF93ZzR4Y0RaYVVtdjNBTUtUSUVTOENDSkdTeHdYQTdKQ2s2QU9mOU9TNHA0SkU?oc=5",
+   "source": "AccuWeather",
+   "time": "2026-12-18T21:54:35+00:00"
+  },
+  {
+   "title": "FAA whistleblower says SMART AI platform created safety risks",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMGdQbGdkM2tVeWdPRTZ3LTl1SUY5TU5JUzRYWHBqQTR5eWRRMEtWcUROZnJQaDZhTDZFS2NUYV83Y21kS3hremgxNmE0YmFydktOSEMya2JLRWNaY0puQzRPNXNRWHpKaEdQb2xOUnl0bFFIMENrSFpTLVJSRk1iazRjdU9ZZEJT?oc=5",
+   "source": "FedScoop",
+   "time": "2026-12-18T21:52:45+00:00"
+  },
+  {
+   "title": "Duffy Tightens FAA Network Oversight",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RQkxhRzFMT3hBMVdYRml1dVMyRDVrRDFTZHcwVUFNZWpZNThJZ09USHZqZWlxZXZKM0VRS2tQdU1heDh4YWtBVlM2YTZHSHNjZFpUSUZsZGt1aVJuSHUzUUxXYnhYNWpLcUNIVDNNbzF0SDlxVTJ6eg?oc=5",
+   "source": "AVweb",
+   "time": "2026-12-18T21:41:27+00:00"
+  },
+  {
+   "title": "NBC 6. . Miami airport outage causes long lines, baggage delays amid holiday travel rush.\n\nA network outage at Miami International Airport (MIA) is disrupting operations, including baggage handling, leaving travelers facing longer lines and delays during the busy holiday travel season. American Airlines confirmed its baggage claim system was also affected but restored around noon. Airport officials are urging passengers to allow extra time.\n\n#Miami #AmericanAirlines #Airport #Delays #Travel",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUVZCYVhCU2YycmN6eklCRzdiU2sxaFMxNDdNOTd3RHJuMWp6UGNSQ1JLeURheXU2ckI5bUl6ak90SUp6alNHc2I2VHRiMThXX2MzaEgtclk5T1VmUTJBSU9UNkNiOEtzaVZDdmZIdEdNSElOLWxnQzJvYkhHWTk2SkM2ejlSbXZ6N096QUhrUmZYaXlIdW54Wm5sZWJwUkhWUjIwTjQ4bFF2NTVPSTdYei1ra3Jyb1NoUy1DdEF3ekNRbmlhOGRraGU5NnMxYldhY2NKY1J2VFVZbzd2dTRBOA?oc=5",
+   "source": "Facebook",
+   "time": "2026-12-18T21:38:21+00:00"
+  }
+ ],
+ "errors": []
+}
