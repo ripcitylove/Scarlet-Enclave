@@ -1,0 +1,289 @@
+{
+ "generated": "2026-12-26T07:51:32+00:00",
+ "assessment": {
+  "level": "elevated",
+  "headline": "5 ground delay program(s)/closure(s)"
+ },
+ "faa": {
+  "updated": "Sat Dec 26 07:51:08 2026 GMT",
+  "ground_stops": [],
+  "ground_delays": [],
+  "delays": [],
+  "closures": [
+   {
+    "airport": "LAX",
+    "reason": "!LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
+    "start": "May 27 at 18:26 UTC.",
+    "reopen": "May 28 at 16:00 UTC."
+   },
+   {
+    "airport": "HNL",
+    "reason": "!HNL 11/427 HNL AD AP CLSD TO V-22 VTOL 2611261248-2712291800",
+    "start": "Nov 26 at 12:48 UTC.",
+    "reopen": "Dec 29 at 18:00 UTC."
+   },
+   {
+    "airport": "SAN",
+    "reason": "!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800",
+    "start": "Oct 01 at 16:33 UTC.",
+    "reopen": "Jan 01 at 08:00 UTC."
+   },
+   {
+    "airport": "LAS",
+    "reason": "!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
+    "start": "Oct 28 at 19:26 UTC.",
+    "reopen": "Jan 27 at 23:00 UTC."
+   },
+   {
+    "airport": "HNL",
+    "reason": "!HNL 11/428 HNL AD AP CLSD TO F-35 VTOL 2611261248-2712291800",
+    "start": "Nov 26 at 12:48 UTC.",
+    "reopen": "Dec 29 at 18:00 UTC."
+   }
+  ],
+  "other": []
+ },
+ "news": [
+  {
+   "title": "Thousands of flights disrupted, power cut due to US storms: The latest",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaEJfY2dzQzkyX3hkS3lqQy12TE9mcVI2TDJRSmtIMUY2M0pIdmJHZnFOYjNLbTBtNTVxNW1LVERCRjlxN1FEalQyTlVwWjh2bzJWbHI5NmkyMFdtTURzTWh2bUF0MDItUEhpaDItTFBfQUxueUZvUm00dnZDclFpcUZiUEZTMk95YjNlZGtrR19HZmtCS1FhVjBfLXZ6dlU3bTZ5b1lBZkN0SWxZYkHSAbMBQVVfeXFMTUZCa05UTGJ6QURCZnpERmxaMmhxTHAxbjRfcjFBU3ppM3ZRRGk2d3ZqTG1XZVZELW5SVDBhNWw1SDQ0d1lEVVd2ZUtTWURHdWxLVVJid2tyY0plLUd1R3ZYZ3FQVHg3U1FDOVVlMlA4S3VkMkV4N3BQVkhDemp2a1dUVkNfdUF4RlJOcWpveVFMcDF3aV9ha3RBM0tWMU1sQ0toX3JCeV9rZXNpQW1hdEtUeVU?oc=5",
+   "source": "Al Jazeera",
+   "time": "2026-12-26T07:12:01+00:00"
+  },
+  {
+   "title": "FAA Miami Flight Reroute Tied to Mar-a-Lago VIP Restriction, Not Cuba",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc1ZSMkttMWdOR1ZzYnlRdXY0Q011R2o3aC04RkxGX0w1MHU5Um03WFl3NElQdU9zc1ZfenI0b25pY0tZdEF0a2RhUTgzUVg5Zk4xbm9RYzJCYV9GUnpMMTE2eEc3SnZ2SUMxVF9JbHpubjlSYWgycjZpUEJXSGF0OFgzT2FYazNmZU9KV1dqV0NDd1lpYlZDODREdks4OFNuYkwzSzdZT1gwU2hyZ2tCbkJsa0Vvb3RZZUViUFZTZW1VVVRGVWc?oc=5",
+   "source": "ClashReport",
+   "time": "2026-12-26T04:47:00+00:00"
+  },
+  {
+   "title": "CNA938 Rewind - Russia-Ukraine war: Where are the peace talks headed to?",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOU0zZ0NsOFJsRV9nOXNTLWhLSHlwZV9xZDduT1JUMWNxdUFjMDk0MkkzWUFMeHhuaEtDR3NDS2FPdm1jYjhSUjRBSF90U2VuUkx2SW44eFE4RjRXRmMtQWl4QS1ValNNTndYcEI2czJUTTZic1VwVDF6VVdjTHJ3UDlkLXJqWHZpRWhZSmNnM3p1NVRtV2FIMmpMeWtOTC1XMlVTaG5RRmh6MTlRblhQaWpLMzRxMnd1b1BqLVhkek1ZZEI2WHJTUmFVcTBMNjdCS0tjVmQ3WkpWUQ?oc=5",
+   "source": "CNA",
+   "time": "2026-12-25T23:24:16+00:00"
+  },
+  {
+   "title": "FAA Plans New Ban On Revealing Flight Safety Hazards To Passengers Over U.S. Airlines\u2019 Fears Of Losing Their Trust",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTkRqcngwakY2M25Pc0NLbU1WY0piWU8zVVUwV2FvWnZ4bTk4aGtOV1huSTZFR3hONWluaXIxT2dHS2J6MVBNUXZLMWhzWlVKVmxYQldjcHowa2RwalZCdTVueU5OUVVjQ0ticFRTM2hOOXBxbXh0NGlhNnFFSkV2WTUteTVPYURBVTdxbC1UaURiM0N3WmxpSG84eGd6R3doRGJiUHF4ek1Sb3RpYzUzMmV5cy1uS3NJamhLaEgyZk5MUTVhMWRyeXotTQ?oc=5",
+   "source": "TheTravel",
+   "time": "2026-12-25T21:32:19+00:00"
+  },
+  {
+   "title": "Power outage tracker: Christmas storm leaves Maine in the dark as flights are cancelled",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBHZHBGbXlnLXVObXhJTXlJd0IyRnRLWVI2MUcwZWwwSnNPc3BPdVAteTdhRGxNV1RrOTY0aGFZNWJjeUdy?oc=5",
+   "source": "www.mltzm.com",
+   "time": "2026-12-25T17:56:00+00:00"
+  },
+  {
+   "title": "Dual FAA Ground Stops Snarl Houston Airports Amid Christmas Rush",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZVhTbkgteWMtR1ZmTVF3TUxMNldxaWVSNHc0SlZ3ZC14NGFxQXMzVmpzd3BCdUluMlZwSFBseC1Ua3J3RW1vRGpSMWZEckxzM2ljWGl6R3pKQzlaTzdqdnBGUDdzQ0Jjam9FdE1wTXVfZy1rLXJWSDVxTjV4cmNJX1dHR0JmY0VT?oc=5",
+   "source": "Yahoo",
+   "time": "2026-12-25T15:33:00+00:00"
+  },
+  {
+   "title": "FAA's AI software could lead to fatal crashes, whistleblower warns",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5weHVnQnQ1MjQ2TG5CeTZMRXBvMEhMX1hIYkpkcG9scDhtWGpTYzlaM2Zoc2N5cE5WSG9rRnNrNE9Cb21WUmtHbDFpSkNqOHJsbUlQeEdvb25uM0VJMkVhQmVEWTAzS2hkQmc?oc=5",
+   "source": "Mashable",
+   "time": "2026-12-25T14:05:13+00:00"
+  },
+  {
+   "title": "'Utter devastation': NTSB investigation underway after Amazon cargo plane crash leaves 5 dead, 5 injured",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0l3THFWXzJhcHI1ZkZaeGV4bmxoTXJ4MXhxMUpyWk9NeFZrYlpzQWliVkJxWWNPT3YySjRJZ19pMFM2eDFGdWVGMlZaQm81RWZYaVgzcXYyeG5rZEs1V1dmSWdNaE9TOF80U0UtcERSSFlsU1FtNlBSSjBzUkxPeXJmTC1pVXZ1TDNuWGstR0dFOFN4ZHd1dEFOWVBzMjhsZTgw0gGoAUFVX3lxTE13WG1Ya21iZUJjU0M4LUdZbVVmVDdsY3UzWml4Nk1iRXUxUU9UTFl1VHRmM0xFc3FZMXZiVWN3MjJrN0JpRjdyd2dZM3lEdmFUTlc2dTIxM0dnVGtMM2hoZGh3RDF2TG5ycllybkRTN1Ezc2pha0MzWWk5clZURXc0ZE5JY1oyNDczRHNocloxaW9pUXZUMmRwT2F3LUtUMEdXRlRKQktlWA?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-25T12:49:31+00:00"
+  },
+  {
+   "title": "Snow storms and heavy rain across US upend Christmas Day plans for millions",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQkZweGNaZ01EOVZrRWkzdzZscWhnWnM5ZnlOSklGREMtOHBlOS1QeVhiUVJDMlhXVDVkRUV5WEhDUE5NbjJtQ2FfX1N1Z0ZQWjlkVkJlakN5ZlhVNE5TeHpGYmJ1WllmV201R2hDRGRPU1ZjQjhUZ0hDNm9XVGdjejQ5b0FTYkVmVFFCbFRTVnJIRlktNF9nakdhMEwwOUdaZU1HVVhRbGkxMEFsM3YwSQ?oc=5",
+   "source": "The Independent",
+   "time": "2026-12-25T12:44:00+00:00"
+  },
+  {
+   "title": "ICC: Bayh plans launching audit process, contract review once in secretary of state\u2019s office",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVUNaVzRPN0NRdFR0THlhNHB0OV9vTTNsUkZ0YzR3YjZMWkRWbWJqSnRSZXRYY1p2Tm9SMlVxNU1YbUZ2VG40d011VEJMNFI2anloYTAzbkZSYWhLUElOR0FlMXZfN1k0aXM5S0llcElaVWtfLXRpTllFcUdnTzdPTktoZ3c2bFdQOEgtdXQzQVAwX2JFRXJQTHk3THRZLWtiTTZjMlFsY21fZXA5R2lJYU5pajB2MkNiQk03TWVoNTRzVnpoR0JKNC0wWnRuSGN3YUpyRjFhQ1k1Zw?oc=5",
+   "source": "Ball State Daily News",
+   "time": "2026-12-25T11:02:45+00:00"
+  },
+  {
+   "title": "Delta system glitch delays 1,068 flights at Atlanta airport",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNczB5cXQ3Y3NtdlhXS3RCOUFYQ2QwejZaYjVOS2lEdHhubW5RckF3RXhRbkVBMU4ySFg2Sm14Tmtwbmx0VzdLeTFsRVBqYXJBb05tLWNFM0E3TVZST1pHS2Etb01VQkM5a0RuNmoxZDBORzNMTm1JN2xkaDdXWUpOd2djQ3B4Uld1Nm1NOE0xR2Fkd3JCUGZWN1p2S25weWdzV1dSM3B1dVVjUFQ3aHBxLVJiNA?oc=5",
+   "source": "scanx.trade",
+   "time": "2026-12-25T10:41:59+00:00"
+  },
+  {
+   "title": "The FAA Outage Was Not About Old Technology. It Was About New Meeting Old.",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcjVQYXJJbmx3SnNfeUlVSVljcjNxYVNYUmhxM0lrTGp1bDNPY3NrZmV0ekJQUVg2LV9nSXc1MUZFWVBvcTludlRXOHN0Y3VSNVV2RW1jdmxqcVRRMHhtOVVkSXZlWFZiSFR1ZDNvOVR0cmoyY2tlNHU4NEZycE1QWmFtekl0VDZvSDBtX3gySmdodG5yMDBMdmVWQ3ZJSmNJUzZ1NnpVbUxSb0RGa2xaeTJR?oc=5",
+   "source": "Cybersecurity Insiders",
+   "time": "2026-12-25T08:43:26+00:00"
+  },
+  {
+   "title": "Out of the spotlight",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaaUtTUFprd203NDF2M2FXN3RiV0pFVTZqalpKT3MwZHVBNlUxOHdXQjhqZGo5Rlc5bDdnSU1rSUw0cVIyUWo3Ymo4RWFheG5BemtJM293R3FFMENrTUEyYkJ1Vi1lMlJhMlZDd1dKS25MYzlhazc3RTl0RUw?oc=5",
+   "source": "Ball State Daily News",
+   "time": "2026-12-25T00:54:54+00:00"
+  },
+  {
+   "title": "New York airport delays: JFK, Newark and LaGuardia",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rbmVUTEtZUm52ZWI4MGcwVTU1SEcxY19INGRwWnJJQ3JyZzhfTGJhN3hCQWtuYy1yMDNqZFF6WmpNOUJzXzVGQkhMaEdueTk2SzZpYzlXT2RXN1BPZjNNVXMxUkRyY1NyQl9uNUxPQXNNU1AzUmF1X2x6dw?oc=5",
+   "source": "Azat TV",
+   "time": "2026-12-25T00:45:00+00:00"
+  },
+  {
+   "title": "Christmas storms cause travel chaos after FAA issued ground stops across the Northeast",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPakg2ZHlNMWUzUFA3dzBCMURiVlFIbWZXNjIwVnpOTWdpdGxvY0hDbGVPWUo1MlpnWGxrVzdYM1ljSkR1Mm5JbXhZMElnM1lrNlpuT21wbi04Qk5od2RDMTdBNDZITFEyc29ZYnNQcXpRUEpkV0txWGdTdzB0U21mRjM5b1FNZw?oc=5",
+   "source": "AOL.com",
+   "time": "2026-12-25T00:32:00+00:00"
+  },
+  {
+   "title": "Christmas Eve storms disrupt New York airports in the busiest week for flights in 20 years",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQY3IwLUdRUEdnei01QTZyeHc2Zi1QTFRFWnR3NHRQZTF6TEp4dzJRNDhtQndueHBWakxvTlVsbmkwOW91cWdzVkxCV2xGdDJqZUh1U01FLVFqSWxzTTZtYWxFVGhGYXVHSjNQanlzRGN4OER0R0FhUnlPN2JJejFVVURtT19RWEFwT0hDSkY0STZDdWlEcEI3a0JmS290MWZGcEpCM0JHeWZYaW02TF9iVldIbnZBZEVLNHNDTW9rRnhnUV9NTGw5TTVJaGFJeDVreEZlNXY4ajZ1b3RxaHpSMURZbXNieUdBSEFiY2xPREVVdmlVckJ1NjJlbkVZN1hCMFpqRw?oc=5",
+   "source": "Aviacionline",
+   "time": "2026-12-25T00:08:37+00:00"
+  },
+  {
+   "title": "Main terminal at TPA during the temporary ground stop",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbk5acVJmdWI0UGlWS01DZ0hxS0EwOU5Od3N3d2ZVdjdEeVlwaXN6RjNUMFlhcE5OOG5Gb3llZFoxT09xbTdPdDRRZGphZXVuZjlZbjNOOUZqcHNLRzh5SzJGRkhhS042Y1Bja3VfX05jblJWSFhvc0Z5cHNzUkktUkthc1liMFNUZ3lBWEtjSm8yaFczWVVKRTBIb3NKOEZMbFRyeFRMc3hkTjB1Uy0zdGp5MA?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "time": "2026-12-25T00:07:04+00:00"
+  },
+  {
+   "title": "US flights grounded nationwide as air traffic control communications fail",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNk9RQm1zelpFaTBsQklkZy14QVR4Y2V5ZkI3NGNKbzdQenlneDNtM09XNkxSeFMtalBlOXJOckI3Yk1RMUJGWGZGOU9fWU0wSGhQVkVjUzVKbklROFE5SmxJbHFkeXFrVVUzTzktZEFNWDlIc3N4VlpJZWthaTY1MVlObTVhXy1vX2hzVXdnSXVVVllFUzZ2dkVoSVlMdzF6ODNOdFlBN1N1S2h5Zmc?oc=5",
+   "source": "Herald.Wales",
+   "time": "2026-12-24T23:54:19+00:00"
+  },
+  {
+   "title": "Christmas Eve ground stop lifted at Orlando International Airport",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTVp6emowU0F1MXpLY0oxaTlKTW96YlRPWTdHNjBKUmJiR0w2a2Q5MGdsMkE3Y0NvbElURmNDUGZrV2dtWVU0VmpfWkhaWkU1UThaQmNmenlvbGR4dV80aUI0YzdVRF9ZSEhNNVZveS1rb1hiWUdjYzFvQXBRSFJsNG5GYmRiT0pOdVhnaFI3VDRxbUpWS1ZOOUNfdldsdGFhaGZDR0VTWTVTLTNNUk1XZ1hxU3NVMUxWaHgtZXp6c2FGdENXNzNOay1Nemx4YTNMbTBJVktZT1VsOWhISk5sSQ?oc=5",
+   "source": "Spectrum News",
+   "time": "2026-12-24T23:30:00+00:00"
+  },
+  {
+   "title": "FAA to investigate after Delta flight goes off taxiway at MSP Airport; no one hurt in incident",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVS03YnJKU1RLWHowcUR2ZjF2T3VVeUl2SW5famIwZFNfNzk1Vnk4b0F0ZjU1dGVDaHl2MlpqM1pYcTB4djFFVVdvZFgteHJUcktjNnM1djBiYXRDSnhSNkt3UWhsbTM3ZjBVcHIzSkJwTmlGYjlNMEFtamFjeUY1T1pRY3FnbE5HZ0lSYnB2Q0pGMTQwTHFUWk56SmVlYjkzLWZ1MW96WjVZYWRQYTlRTHMwbTYxYUpPQWhBWEQwRGRPSFYzbVE?oc=5",
+   "source": "Valley News Live",
+   "time": "2026-12-24T22:59:00+00:00"
+  },
+  {
+   "title": "Ground stops, delays at NYC airports on Christmas Eve",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd0h6MlNzNGg2YnlFSmNDY3MxRVBkUjA4ckVsakFhaXRnb0xQbGRiZzhMYm94Y3NhdTg5VWNqdjQzRTl6NHVrRF9VaVMyTUhBNnNLQWVmN19wV1JlX2NRRVFXcW9vRTNGMmpEaDZKQ3gwVnJ1aTBaRTFQVkdiQVdPZXZB?oc=5",
+   "source": "AOL.com",
+   "time": "2026-12-24T22:57:12+00:00"
+  },
+  {
+   "title": "Flights resume at NYC and NJ airports as holiday travelers slog through storm",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUEpFRGw1RlFqZzV0Wi1HZzZHMHFVZVRtY0ZWbDJzSzFWTlAtT3JSOE5uMk5MbFZ5Smlfb0VSRy1BUnVLM1NLc0RDVHhYWDA2Zk5JZTlvREwyQzQyS0pKQTVXZFlCTGxtMlFVZWZEVENQR1YxdDZoUzVhNUw1SnpUeXF0VzJkU1R1V2UydjFlQnV1aThuOS0wVTFIVVV0Q0FyZHdlaFF4WTI2dFVXY0g2cEhn?oc=5",
+   "source": "Gothamist",
+   "time": "2026-12-24T22:22:22+00:00"
+  },
+  {
+   "title": "FAA Grounds Flights at JFK, LaGuardia, Newark Amid Christmas Eve Storm",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50VTBiTHprNzFJMXhlNTJPdjB5bGFQRHRtOTdZVlNZQVNyS3BHWVhCQk5HS0tGbHJPMkhwOHRVbGFrRXg0NTNONFFGa3NOS2tIV3F3T1dCRmlVRThPd0lfM1JBYmg1WjhDTEJaZlJTakxXbEdQdlhpY2N4aDdSdw?oc=5",
+   "source": "PinkNews",
+   "time": "2026-12-24T22:22:14+00:00"
+  },
+  {
+   "title": "Delta plane\u2019s scary slide off taxiway slows flights for hours",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZHF3aUxJUjd4UzBFRUNqbE8ycWdMVWtBMHlJQTdNVjZGVWlUbXBTMlRYdGRuaEpxUXhOa3NPSV9sV1pNRFB1c2FLV0d3Z2RzZmpsQjlGYWlQMUU0bjVjUS1Mc1lXRUZCaUlXME9fTU5iT2kzTVZUckJZM0tDZV91VG9wV2xQQ1JHc0hlS1piS25TX0o3SS14WVhMb0dhc0ZBMkpRM25WbmRHZmJoa3JONWlOOW1ZeV9fNU5RMg?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "time": "2026-12-24T21:25:34+00:00"
+  },
+  {
+   "title": "NYC airports travel alert: FAA ground stops hit JFK, LaGuardia and Newark - what happened and why did dela",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQVkZXNU43THNIdUUzM2N3b2plX2NobkU1bERzeE4xdV9lSXNvMVEyMlI2endXVWlObUhwa1duMF9RLVhyTlI1NFlabjZ2bURVb1JnelI3a0ZlVFhYNldLMWxTNXFsUDlWM2ZqTHNsVm1VRUNXZG9jYWJRQzZlLTdaT0VIQ0xGR2Z5V1c4Qkg4NFcxdzhrYUtLZkJsUk1pMUdycGZqWER0X3p3UmczWEwwdHpzTUxhZXB5dk12NWxCcEw1VnY1aUpWdnRmY0EtcGs1bm9wNnF0cUdEMDNKemo4OWFNWGxodEw3cFhycGNwendiWmZ6ZmpkMlhsSzY2R0FfODc2c3lrNTI0dzNOQVpFNGItckotUkdMdmtQcEpHSzdERE9CaUNWU19n0gGvAkFVX3lxTE5uZDFpUEdiTS1GWktPV2pnQWhydFNrRDhvQTFxTWN0bU81V2RUV0JpNVVjT0pmcXhVTGhhMDNQZUFmaXh1ZEZPMG1ER1hZcV8zQk5yY3JNbWszQTExcnJ0SXl5SnVkMHJKcEdISElvYlkta3FIVzA1NnF5bkVtQm1zZzFCUU02d3JZeVRDYjRiUXdMcDRMWk5vRUxGLS02SHVUS2hJSVhURWZLUW9rY2FVXzIwMlZRUTFUUFlFanA4OU9lNGJ3VVlOWHpDU1pPeFNQRm02QmhTaHpHN1pEN0NlSTlZbnF0UUpmYTI4UEVJUE5NeERYXzA0VHlCTDd1cW8xZjAtaXJyWnhVc0lYOU11ekV3dGVfZlY1Ti1rQU55enJmLUMzZmdOT3pfRnhVNA?oc=5",
+   "source": "The Economic Times",
+   "time": "2026-12-24T21:23:23+00:00"
+  },
+  {
+   "title": "FAA Imposes Ground Delays at MSP as Winter Storm Disrupts Flights",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTlJhdk91d3Q3Tk5QYzNLUV9kM2xrZnphdXVvTzZUMUpPcTdzQjlxbHZMU2ctNVdDTTFHdWtwVk5ScTZIYkRHME01cVgzN005Wlh1RUQxVWRjc1RUQU1WWDlSeEJlYzRjMjZEUDlRZDBHTTktbTFhTlNrQmp4UGhjN3NQalE?oc=5",
+   "source": "gadget.qoo10.co.id",
+   "time": "2026-12-24T20:31:29+00:00"
+  },
+  {
+   "title": "Ground stop issued at TPA due to thunderstorms",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIRHJoUG9sN21mYTJSUmJrcVdQZk8zcWIya2d2MGVpVXhoaFJGeGdSQU5FWlNMaHRzUWRrMVk4TnhRNkkyMVk0QVRVcFlzdGU0QTc3bTF1MjJ1OWdUd0RnSk9IQkl6alBTOHZmYVhVaUQ1dDAyWWlIeTF3?oc=5",
+   "source": "AOL.com",
+   "time": "2026-12-24T20:11:50+00:00"
+  },
+  {
+   "title": "FAA Lifts New York Airport Ground Stops as Holiday Delays Persist",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tQnRLM3Y3NG9zd1JoX0Z2UE1BaW1ScmttLUVqbGVFcjR3eGlxNUpyR0FSeVZJS2tUQTBaNDlvYzlOemhHQTFFZ0ZjSG5vNkt2aUVhMFdzejFMcUpSYlptTHFSX1VWdw?oc=5",
+   "source": "Demokratis.co.id",
+   "time": "2026-12-24T19:43:00+00:00"
+  },
+  {
+   "title": "Storm Disrupts NYC Airports During Christmas Travel Rush",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zc1pUZ3pSaHR2VUoxNjFST0xuSU9HOE9LRS1jVWsxcURyNG1rZGJSYjNwMUpZR2c5NG5heUhabVdyZTJZUkhsT0I3LXhQUUxBQUNZbWdURHk1VnFrUDRKN1l1NTdiNzZxUnpCSjBWNlkzdw?oc=5",
+   "source": "Limapagi",
+   "time": "2026-12-24T19:36:00+00:00"
+  },
+  {
+   "title": "NYC airports ground stop: What's FAA ground stop means for holiday travellers",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd1p4MGZwcnNleU81VVF1VFFaUVJ1a1F5UUdrV1Vwd0VSR0NrS1drc2xrckNxNFUtZHpIMGstY3JFZmJHbV9SV0pfUXZPbnhRU25jUjVPR1IwbjBFSWdua2JLY1lRTENHM2Z1Q05Oc21yQ0daa1NQVnVGdlQxT2JVZTdrVUVDRjNkWFVXRmNnT0NlRTNaMHQwTHh3QThpZjBrRFBJOWZrNVlvS1Rx?oc=5",
+   "source": "Geo News",
+   "time": "2026-12-24T19:27:00+00:00"
+  },
+  {
+   "title": "Is there a ground stop at NYC airports? Wind halted JFK, LaGuardia and Newark; delays run into the night",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTkFCUm96c0dyLUYtb280RWxxeUpTbGxpblNVZjdROG1CT3lwSW02eGNOMUM0YmYxb08zUTVWcy15RE5sLU53VE51RHppMXVRc1FJM3gyT2x4VFE3aWVFWVZIT0ZwelB4N2NCZmFVYzdLVHF1UHBlWmMtRTQ0TmFPUTdJVElWb1pQQi0temVVSGpwWENURWEtMklmdW5MRlpHZWR4TmxRa01MY3E4dkphaA?oc=5",
+   "source": "Nacionale",
+   "time": "2026-12-24T19:24:56+00:00"
+  },
+  {
+   "title": "Delta Plane Leaves Taxiway at Minneapolis Airport in Snow",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtMTIwUmtqY28wQmNya296ODk1MFNsX0ZYeUVOVjA1b1NTZVVqT0RueFp5YjRnMDNiRWQ5Vlc3UVJKdkE3QkM4WFlOOVMzbWlmUjNSWWFUaHBJUERmTmlsYzh3X1BlTGFkQXBzLTNnaFp3am8w?oc=5",
+   "source": "Demokratis.co.id",
+   "time": "2026-12-24T19:23:00+00:00"
+  },
+  {
+   "title": "FAA Halts Flights at All Three New York Airports Due to High Winds",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdjUtdFJjaTdSdXlmeDNjYzNkRWpFVmcxWXR0Nmhab00xTTdrRVFhV202aGZzSGx2SUhlVVBXYjh1RmVRVnA2eUVNUGJfa3p1R2FlZTdWM0Q5bGhMUjVIbVB2eGdSQW8yU3hZdVBocVdnWFk2aV8zM0dGMm80UXIxMHBfcU01ei1Mbm9KeXE1MVRrdFJQRVFfcGFsMnh6OUFnUTJ4d1A0YTZtU3N6dEE?oc=5",
+   "source": "Dosya Haber",
+   "time": "2026-12-24T19:04:18+00:00"
+  },
+  {
+   "title": "Delta flight exits pavement at Minneapolis airport; 190 passengers aboard",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcnhqaTNGb0U0b0tHWXZZOXZWb3FNVlJhZ1o1TzdlaFZ2bVdkV2FqNFdRV09Pa25Ibmw1aXhiME5XX1BJeGlWdE00Q3l2bTJBSHFkM0c3dGxkWUVfakNvWlZKNHV3a09Salk3R2VvcjJrV1BRQ2dLX05LNXZkMFhoU09Ba3JqVGZBb2dzSUowV1pQLVczeDZtMDQ1VnRSWXUzWUU2djlrVUNxaXB0ejVFN09CY09Wd9IBtgFBVV95cUxQcnhqaTNGb0U0b0tHWXZZOXZWb3FNVlJhZ1o1TzdlaFZ2bVdkV2FqNFdRV09Pa25Ibmw1aXhiME5XX1BJeGlWdE00Q3l2bTJBSHFkM0c3dGxkWUVfakNvWlZKNHV3a09Salk3R2VvcjJrV1BRQ2dLX05LNXZkMFhoU09Ba3JqVGZBb2dzSUowV1pQLVczeDZtMDQ1VnRSWXUzWUU2djlrVUNxaXB0ejVFN09CY09Wdw?oc=5",
+   "source": "Fox 59",
+   "time": "2026-12-24T18:48:21+00:00"
+  },
+  {
+   "title": "JFK, LaGuardia and Newark airports hit with ground stops as Christmas Eve storm sparks NYC travel chaos",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNamNNeG9kRWlBUDZheDhkXzBFRVhnRFBMZFlXemc0bXQtaC1jdlFLNWZpR1RYZllPYk5FRGZlUldjdG5qZU9sZFpYUFBVX0VQc1pNYVUtcklTTTMyN0VUOUNZYzhjcEN0azM2emhOXzN5RmZRLWZDZmFoNWZ4RHJTa2trZU1iVThoQ2JWUDYwOFh3QmhMc05McFM0N2J2T0FXWW5QNUpIa25FN3VEbTN2cEF4dmMyeWZQeDFmQQ?oc=5",
+   "source": "New York Post",
+   "time": "2026-12-24T18:30:06+00:00"
+  },
+  {
+   "title": "Boston 25 News. . Logan Airport is already seeing over 80 canceled flights and at least 65 delays. As today's storm picks up, we can only expect those flight disruptions to continue.\n\nAlso, special shoutout to the guy who gave our cameras a thumbs-up in the beginning! Safe travels, everyone.\n\n#holiday #travel #weather",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbGk5aHRya3lJanFTdlRFcUh6Q0xpMWFyclhrdEVCTUpNVzF2SEx5YlZVbWt1clJLcDZ0bHV3M3k4d1hPUThnQjVtVUxhMWhxVFdzYXRBc3gzeWtkMGM1M0hPRnRSN1F3VWJhaEMxMmt2YUt2c2ZtVWxZV19QdU83dUpRTVFYWHZPN3V2NV83RkFxUkR4Z0Y5ZVByR3hpWEZhbjlfMDRBcGw3TFlOVERveEVaVGRkU2QxQlF3UnY4a2RIUnVsVWZicVZzYmNWVi1wZFJoeWtVMmJPZw?oc=5",
+   "source": "Facebook",
+   "time": "2026-12-24T17:53:03+00:00"
+  },
+  {
+   "title": "Christmas Travel Chaos: Passengers Stranded Across US As 13,300 Flights Delayed, 850 Cancelled",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdTVJTUxXNWlNSTdDZmJHS1ktd1BoVDN2N2JxVXJ2UVpGUnpLbDVUSEpycDZyYVplQ24wZC1ueDZsY2V0RThBcjc1Q0YwLXhSaWhXaHhrcURucE9NbWZjeWZoNnc0R1pmV1A3YTdIcDRFMGlCN0Q5NGVTLXUwcUJieFN3VHByWDVFbm1VMzJKZ3JkN2NxeDlCMnlqb3BGaFRCQUpTcnozTktua0dyMlhkbUZzTVhSNzdLanZfdENyYkQzMVJuYXFySUZYVXhhcW81dERvTFBn0gHbAUFVX3lxTE8xVHR4Mk1YakhxQ0hxZVUzdEU1X2w0enJNb0JuSEtKQ3Z3eEZEREZGdmtxd2lVTVBHZGQ1TUx5YWxvdDZlQ0NPOUpjQXgxNTRNV1JxTnlaRlg2RG5wUUFZRFFLQ0RqLV95RzViT2gtN0Z2eU9jQll6QUlXc2pqanpsZGRhVzRDN0dfY0N5eEpkRlNHY3pNMXlKTWl1NG5lN201dV96OEtHa3BjQ3l1RWViNTk0YTE5WmVrMU1TQUxwNkExNzYzd28yQWVXeEQ5cnA4N0xVZmhhMzJtYw?oc=5",
+   "source": "Times Now",
+   "time": "2026-12-24T17:46:26+00:00"
+  },
+  {
+   "title": "What an FAA Ground Stop Means for Your Christmas Eve Flight",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQlZOOEw1TmpqUXNZY0FOT1pUQ09KQ3dZZWxJdFBLTDEwOTFuZThHWWFacHJCWi10N0Y0NUlJMnYzNmF1S1pYSnVuUExZLXZXQVdLUDM4Nmo4Nnl0WFpUd2JQYjA4UFpteVpnZHRmd2FZZ1NURXVBeE1WcUc1a096eA?oc=5",
+   "source": "Rolling Out",
+   "time": "2026-12-24T17:41:41+00:00"
+  },
+  {
+   "title": "FAA halts flights at all three New York airports as Christmas Eve storm brings 60 mph gusts",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa1RRT0FYQ0NBbE5SbS1KTFN6THd6M241VGI0T3lWeVR3allUQmswMEU1RFByQjlKQi01djNwS2tWdUd0SU9RTmpsWW1pYzkzamFkaVVsMi0teTBuMXYzR2hfbG0yWHdxb282U3pnaExST0lNV0lKNTVodFYweG91S2ZzcnJXelNNUFE0VUt4cDR3T0F6SndfRmc0UjgtOEtiVzljYllXek05MG42UVNmVWpjLTZ4alR1ZS05XzB3bHVDSUo1dWhV?oc=5",
+   "source": "airlive",
+   "time": "2026-12-24T17:38:31+00:00"
+  },
+  {
+   "title": "Flight delays at NY airports: Check JFK, LaGuardia, Buffalo and more",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQajBXeExZVmFSWVNIbFZXYmdQNEhOSWQyc0k4QWlVRnBUUkNsVjh3SXlfV3F5RU9NV1FyclNmMG5CUEtVWmVKbklrcDZSSTBYMklJeFdsOXgyaW8tQm5Td3U4ejZYN0hDU0wxM2NNb1hxdTBuM3ZodzVoVkk0a042YkFhR053RER0M0ExOW9jT2p6RVJqdWlDWllOWEdaem1Ub1VWaHpfZ29sZDdYa0ROYXVB?oc=5",
+   "source": "Democrat and Chronicle",
+   "time": "2026-12-24T17:28:00+00:00"
+  }
+ ],
+ "errors": []
+}
