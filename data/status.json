@@ -1,0 +1,323 @@
+{
+ "generated": "2027-01-02T15:14:19+00:00",
+ "assessment": {
+  "level": "elevated",
+  "headline": "8 ground delay program(s)/closure(s)"
+ },
+ "faa": {
+  "updated": "Sat Jan 2 15:13:31 2027 GMT",
+  "ground_stops": [],
+  "ground_delays": [
+   {
+    "airport": "RIL",
+    "reason": "airport volume",
+    "avg": "6 hours and 26 minutes",
+    "max": "11 hours and 45 minutes"
+   },
+   {
+    "airport": "HDN",
+    "reason": "airport volume",
+    "avg": "1 hour and 57 minutes",
+    "max": "3 hours and 53 minutes"
+   },
+   {
+    "airport": "EGE",
+    "reason": "airport volume",
+    "avg": "1 hour and 43 minutes",
+    "max": "5 hours and 21 minutes"
+   }
+  ],
+  "delays": [
+   {
+    "airport": "OPF",
+    "reason": "VOL:Volume",
+    "detail": [
+     {
+      "type": "Departure",
+      "min": "16 minutes",
+      "max": "30 minutes",
+      "trend": "Increasing"
+     }
+    ]
+   }
+  ],
+  "closures": [
+   {
+    "airport": "STT",
+    "reason": "!TIST 12/021 STT AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 340-201-0098 2612301000-2701112200",
+    "start": "Dec 30 at 10:00 UTC.",
+    "reopen": "Jan 11 at 22:00 UTC."
+   },
+   {
+    "airport": "LAX",
+    "reason": "!LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
+    "start": "May 27 at 18:26 UTC.",
+    "reopen": "May 28 at 16:00 UTC."
+   },
+   {
+    "airport": "HNL",
+    "reason": "!HNL 11/427 HNL AD AP CLSD TO V-22 VTOL 2611261248-2712291800",
+    "start": "Nov 26 at 12:48 UTC.",
+    "reopen": "Dec 29 at 18:00 UTC."
+   },
+   {
+    "airport": "LAS",
+    "reason": "!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300",
+    "start": "Oct 28 at 19:26 UTC.",
+    "reopen": "Jan 27 at 23:00 UTC."
+   },
+   {
+    "airport": "HNL",
+    "reason": "!HNL 11/428 HNL AD AP CLSD TO F-35 VTOL 2611261248-2712291800",
+    "start": "Nov 26 at 12:48 UTC.",
+    "reopen": "Dec 29 at 18:00 UTC."
+   }
+  ],
+  "other": [
+   "Airspace Flow Programs"
+  ]
+ },
+ "news": [
+  {
+   "title": "JetBlue aircraft makes emergency landing with nose gear up",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ3ltLVdiWFhyU2dycnVtSXZ0eTVkOEtlQm5Ld1ZnOXR5MGhOclNldXR6elZtUXJ1UzZwOWlxdEFrTHNrTk1Ed2RBQXJQZ2FVWmE5dWpnRkRSZzlTU2NSQVFFVEpaU1ZXajdwSU5XbzZjUHpwaDdObDFUTExWc1NHd2lDZ21Ubjh4MkFBWjZiV0FJMXRha3lpV3Jn?oc=5",
+   "source": "NewsBytes",
+   "time": "2027-01-02T12:11:20+00:00"
+  },
+  {
+   "title": "Swiss airspace restricted amid technical glitch: air traffic controller",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUmpFYUk4NWp0V1VnclJIamt0aUJtQWViVTQ4RnZDWFZNUmUtTnZYd2dZMXZ1QURveU84dTVtUkZIeEdHemlQZmVMMjBFYzI0ZWRHTXZnRTc4WHF2Z3JqUVZkUW1iaEZreElIaHk3YnZla1hob3o5VEpjMnYxRWRrQlluSDVJZmdONUZHR2duOHU0aTZ1UF9OX2tTSlN2US1RaXBKMU9SMWFZMUlQcEFsTFhOVTJWd0oyQ2RGOS1n0gHQAUFVX3lxTE5yZzQ1WUVtXzVFc08zTnMxaWRlLU9mVHBwX3BTb2lYbDZ0bWpScUJXZm8yVkI2aTY5RnFlWGdIWHh6YnVucU9xYVBhQlJsaUEzN0FaemROVXZLMnpQeXFRcTkxQm5IYUFOMUNSSDlVOUlrRzl0a0ZLNXVBRnhnaE5VOWxQbDladm1PaUwyMHRLaWprVEVBNVJZa0pQdkZyU0pmQThkbVdJT2FwUlhuTTlucDhBdVBxRVVZaTZ1ajRkY2pEMFpwZ3FrSDFQMUVMTUM?oc=5",
+   "source": "Gulf News",
+   "time": "2027-01-02T10:56:56+00:00"
+  },
+  {
+   "title": "Extreme Heat at Salt Lake City International Airport Cuts Aircraft Performance and Prompts Flight Diversions",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OZFhNWVpQQVVBS19NeHl5YVdWNTU1aGdKUlRub1NZVGpqYUxKSkZab3Z4bWoyS2VwbXZ0Skk0YnU5VzhkaG1TNGhReGNoTXVvV2FQZDFQcEtLRVgwSWlwYVotdEpjZ29MUWJPYkdoXzI5ME0?oc=5",
+   "source": "Avi-Go",
+   "time": "2027-01-02T10:41:14+00:00"
+  },
+  {
+   "title": "Snow Disrupts Seattle Area: Hundreds of Sea-Tac Flights Cancelled, Power Outages and Road Closures",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxMkpvdVNtSF8tNVNKZWpzMGZNMGtTallveE41ai1pTkw2Z1EweHMwNTlRMERWcFJOWHBqQnhMNk52c19CSURFSTl0ME90VEMxdzlsLUVwNXZTU09YcG1tbHRHeThYTnQ1T1loOGdKU3lTdDA?oc=5",
+   "source": "Avi-Go",
+   "time": "2027-01-02T10:41:10+00:00"
+  },
+  {
+   "title": "'Utter devastation': NTSB investigation underway after Amazon cargo plane crash leaves 5 dead, 5 injured",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0l3THFWXzJhcHI1ZkZaeGV4bmxoTXJ4MXhxMUpyWk9NeFZrYlpzQWliVkJxWWNPT3YySjRJZ19pMFM2eDFGdWVGMlZaQm81RWZYaVgzcXYyeG5rZEs1V1dmSWdNaE9TOF80U0UtcERSSFlsU1FtNlBSSjBzUkxPeXJmTC1pVXZ1TDNuWGstR0dFOFN4ZHd1dEFOWVBzMjhsZTgw0gGoAUFVX3lxTE13WG1Ya21iZUJjU0M4LUdZbVVmVDdsY3UzWml4Nk1iRXUxUU9UTFl1VHRmM0xFc3FZMXZiVWN3MjJrN0JpRjdyd2dZM3lEdmFUTlc2dTIxM0dnVGtMM2hoZGh3RDF2TG5ycllybkRTN1Ezc2pha0MzWWk5clZURXc0ZE5JY1oyNDczRHNocloxaW9pUXZUMmRwT2F3LUtUMEdXRlRKQktlWA?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2027-01-02T10:37:05+00:00"
+  },
+  {
+   "title": "FAA issues national ground stop due to 'extraordinary circumstance and reasons for safety\\",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQQUNnZDlyNWFwdU1yU3VsODF5SHRaWklYdDJHWEtlVnBxdUVCTEtXdlhHa05TazVVUVJkdU9QbTVXdjlFQncwREY3OFNtZGtUZUJGSzFHdmQtSjZrcXhvTW9GRUx5NDhZUVNPaUVyU0M3ZlBMNXh2cHg0djlra3lBVy1nWVFna3ZZSEJWeWFRaWt1czZQRGswV2lGVF9JU1VaQ2Z3X1RudTNEQnRfYlU5TVhWM1FVUGs5YVJPSGExaWN1STl1YldrTU5POFNpaUxoSnlJNkdXRDNsdkxsWlQzMHRfVU81R1FlXzMyLWg1OGs4T0pHT0lTMkw0MWI0bU01ZUk2LXBCdm5vcTM0NVE?oc=5",
+   "source": "The Daily News | Texas' Oldest Newspaper",
+   "time": "2027-01-02T10:35:44+00:00"
+  },
+  {
+   "title": "FAA lists ground stop for arriving flights at Houston's George Bush Intercontinental Airport",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UMmM5OHVNTk5Hd0prRzJ2TzJGOVRlVUt2Rm9TQU41aTR2TUVwcC05Zk9NZ2tMVFoyT3JxbFU4dVk3Q3VkRDBlZ2dhZVM1QlVVYUZfa2Z1MTJybTRxSEZnUEluWUNwSlZ6YVVTVm1jUVpmYkk?oc=5",
+   "source": "Avi-Go",
+   "time": "2027-01-02T09:47:00+00:00"
+  },
+  {
+   "title": "JetBlue flight's nose gear collapses during landing at FLL; one runway reopens",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcWdGV3F0NXdIWmctRnQwXzhBUGVrVktBXzU3OWV0UjBIOVNBaWR6TjRnVzNmVC1lamxOVUh3VDRMQWUxb3VmZGRCZ05ZczJ3c3MwZFMzR2lJbHRadV9NaER5QUd5dzhlVmp2WXl3S1dPLWFCQV9XcXNiMVdLQjMybi04eDhxNXdJQmR0bTJlYjhRMXlR?oc=5",
+   "source": "Geo News",
+   "time": "2027-01-02T08:18:00+00:00"
+  },
+  {
+   "title": "General Aviation Aircraft Skids Off Runway 1L at Harry Reid International Airport, Prompting Ground Stop",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvLUFBaEJYRVlqenFhN29QUXRfTUZ5RUhlX0tnckVKU2pqeUhEd3hMRW9aeUdIZ25JOG1sclhJT19sUHktYXNoMVBDTWFTN0p3eDhoenVmbE9EUmdqY25HMURHNW9GN21mU2N5RF9oLVhKOTA?oc=5",
+   "source": "Avi-Go",
+   "time": "2027-01-02T06:32:53+00:00"
+  },
+  {
+   "title": "2026 Air Travel Disruptions: Middle East Airspace Closures, Fuel Fears, US ATC Outage and European Congestion",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zTEFqNnh0dUNKWkllNVVuQ1NvREtpdzNxX000RGFGQ3pWUUduRWVoZHZEblNsWmlSa3hCaFB0SzZxTHdKcFZ2MGt2U0g3RktLTG1ycUdhaDhNQkRUWXdRWlVoMWJWZDg4ejZqajFITU1idEk?oc=5",
+   "source": "Avi-Go",
+   "time": "2027-01-02T06:32:04+00:00"
+  },
+  {
+   "title": "Iraqi PM Visit Prompts Midday Airspace Closure at Reagan National Airport, Disrupting Flights",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TZWR3dG1VS3Z5NFpZYkR4WU0tMW9zMjQyMUZQcWVHX3dCZnVlUXB0ZVYtMVd2TkVGbzYwTVMyeUZvNjRRTXg2Z3Jxb3FEYndRdFV6ZGsyQWtDYU93REFqcTBsSlVEMTRESzlPMkQ1eEN4Ulk?oc=5",
+   "source": "Avi-Go",
+   "time": "2027-01-02T05:26:27+00:00"
+  },
+  {
+   "title": "Belgian Air Traffic Control Suspends Services During National Strike, Grounding Nearly All Flights on Monday",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93S1UtT01KUGJ3aVVaNkZxT3pSWXJGcEdyUTdIalB3WE5BblZpNnROUmpBdGNxVTF1elR5ZWdpYk9yamJ5S0pFRDZsZ3o4V0tJd0NNV1hNZHBCVmg0SlJGejdWaUt0MDNzbVh4bk5fMVdKZmc?oc=5",
+   "source": "Avi-Go",
+   "time": "2027-01-02T05:10:34+00:00"
+  },
+  {
+   "title": "Airways Introduces 38-Movement Hourly Cap and Summer Slot Bookings for General Aviation at Queenstown Airport",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HdWFsTWUzQ3dReTlZNF81X3hxY1NVMTRNbTFwdHJHYk84REFwOFBmT1hhMU5DSjZkOUZqdGxEdVZBb1dlbENwVlg0a2FKRlVzdXRuQnN2T1BERlhNNHdVeDlSX3JoUmxjY1ViRG5kM0YtNTQ?oc=5",
+   "source": "Avi-Go",
+   "time": "2027-01-02T05:10:26+00:00"
+  },
+  {
+   "title": "WNBA Postpones Liberty-Wings Game After New York Charter Flight Grounded 12 Hours by Mechanical Issues",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iQjk0TkVyUE1teTI2bF81R2pjM2lxRTNybTF2enJ3amRiSXpuenB6aUZsQTZERXIzNDlPYXRTSENENl9tT0FqRnBRaVc3SDM1UUtiYmpOUUlBcURnaVprdDhQQjBkcW52TEtxRkVZNjI2Z3M?oc=5",
+   "source": "Avi-Go",
+   "time": "2027-01-02T05:10:17+00:00"
+  },
+  {
+   "title": "JetBlue flight's landing gear collapses at Florida airport leaving passengers injured",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNamwySHB2WFprNDJVYnVQUkVSMDB0dWJ6djhUVURZeXFMUEdDZ2tuQlV0WThDRXdycVNxZDI4d0Q0OXFHdHFVVTluU2ZLbkZEX1k4b2M2aTJOMUxfcE5BeVdHNkpSTUxtVXVYdTJLRzBzdXk0NDYzc3VfU0tpdnp5NDJMaWNfSmI0Y1NGazhlZUtjS3VhenAweExIREZxSkYzYTFxcWxDdUxPRlE?oc=5",
+   "source": "MEAWW News",
+   "time": "2027-01-02T04:50:32+00:00"
+  },
+  {
+   "title": "bobby_and_sam_studio_RF-7.jpg",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRXlQWnN2UUZuSHhLdXl4d2pmbF9ud2l4QXRJc2dZcGFzS21rY0t4WnMxb1pzeF9CWEtWd0lBdDA2SF9rcndlajlaTzBNRE93eFp4TlE0ZkgtRGgyU0tMUlRYSFhFVnBoS2dxR3A5WUNNTGhnWnZEYklnSEFOZlQ0ZURn?oc=5",
+   "source": "Ball State Daily News",
+   "time": "2027-01-02T04:35:27+00:00"
+  },
+  {
+   "title": "JetBlue Flight Nose Gear Issue Triggers FAA Investigation at Fort Lauderdale Airport",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWlZrUWM4cWpxLUlMNVVOX08tdTFOd1NyZFRUakxRRVV1d3Y0amwxS0RFYm1TaXItQ3BXN0RMeDhSRFVERlNsUzVlcWFyX1AweHFuZUgxdjZlcVlfdkpHSEktWWFUVEI5MVRxdVpSRHlaNFFSekJDZVBoSjBxYXloUEtjMEVacU9VamhxZ0d0N1hCZmFMZzdHc0pIWHRwWl92bURzUm45dFd2aUtiSzEyNnBBN1o2azB1bnhMSlcwbm4zcGFRN00wWTBNTVFNdw?oc=5",
+   "source": "Travel And Tour World",
+   "time": "2027-01-02T04:22:44+00:00"
+  },
+  {
+   "title": "What are JetBlue 1784 passengers owed? Bags left on the plane, missed flights and injury claims",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNS1Ba25SLWVLbmtUdTZCaHJWLUpaRzlxX0NYQXBzSDBqcmQ0TV9YRjdwbUk4bHA2dWtWRml6QnFTeEdKYjVDSWZsbWEyemRvRi1HOVg2M0FrUWRfck45UnFMLWZHVnExa0JfdUVPZVBtOS1neWFxWEFLUTlFdU1WaUxiTzNZdlUtblRBRlJhczZxSHJQMktmcDU0dG91WG90Z0VaajhNVEpqZmVENEpCd2JFLWJKQlhlR21pcTNn?oc=5",
+   "source": "Nacionale",
+   "time": "2027-01-02T04:15:13+00:00"
+  },
+  {
+   "title": "FLL flyers met with confusion, delays after JetBlue plane makes emergency landing",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbVQ5VUdkWjRFNXpKVmNBNG5ONjRWQ0lDMDExYktLZXVUVllNWTJaMlF5TWdBTHNMUFBabTdtYW5YUFF1bzFmYTJVc2l1RFZSaXFxTVFvQk41aHFKaVlPTC1mSi12dE14emRVLWlWcENRYTdkcTU0bUdQcWVIYVpoalVtQ3VybTEzTHJfT05IQmlzY2tQQ1JaYzBsUnNUWl92X005ZGxGS2tOUnZReDBzN25vaUVQaUxB?oc=5",
+   "source": "WSVN",
+   "time": "2027-01-02T03:53:15+00:00"
+  },
+  {
+   "title": "3 separate ground stops issued at San Diego International Airport amid severe storms",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNnpmNDZDWmZZRFo4cFRSN2NUVUtObnNPRWxyQTIxVkppR3FTZWhxcDVRaV9WaE85bkZ3S3NhNnRoaWR5Tmk0bWxOQi1qUnNhWFhmczUtR1RfU252NTJaV2VDUjNJVlBzZTI5MEw2SHZjQWlRVEdQSmh1SzRYVzdYWE5YRGhJMHgxTzh3U3lVR1k5MnfSAZgBQVVfeXFMTUZSWUVRSWdXcjNoQVh1Q3o5bUZsa1pIdHMzTjBaNjA2TUtHYXVuWjNPM1VwWElZbWo3NXplNHlqYnkxNFZnWVlsMTAtSXJobHNQRmE1TmhKY3gxUndfa3VXajJtelFiekxURkg2TXBGNWJZNFZzX2VTYXBPajRTMjhPaDdBcEFuVm14MzUzTU00VDdOV3VuckI?oc=5",
+   "source": "FOX 5 San Diego & KUSI News",
+   "time": "2027-01-02T03:31:43+00:00"
+  },
+  {
+   "title": "Fort Lauderdale Airport: JetBlue Ground Stop Extended to 10:30 PM, but Fewer Flights Are Covered",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWVdUZzR0WkdKcTZNSkMxM2ZDZlNLaE95RXo5MDVMN2YzUFY4UzgtcU5YbTgtTmZjdHpOaXNTNFRUS05VZzZocF92OWthWTJRcjlBV1NuTzVJTDNOSFA3R2FZTjRELU04Uldaem1LZ18xc3NaZGx3X0xkV3F4Y3ZqaGxfTmp4VzczOFdfSHgyRWtPVkgteHNPMlVxXzhnangxNTUyT053T0ZaOUwxcE1ybExiOXNSVnNZS2ZudFdpODNGNTdoOHZ3?oc=5",
+   "source": "gadget.qoo10.co.id",
+   "time": "2027-01-02T02:26:16+00:00"
+  },
+  {
+   "title": "5 hospitalized after JetBlue landing gear fails to deploy in South Florida",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWW5ES21DRTZQajA2SU9nQUUyS0JQUGg1M0hqTVFGM0hPWldndnQxQThMb1Y1eG1fS01EeXROd1JvLWRuSWtScmdnb3R5Y3BLUGpZcnY5MmtIR184ZDFBcDdPQjZndTU5ejh6WWNiQ0lsU0FlNkxRckRYaUxsOUtEWENqNHBpSFZ5OHo4cVdnR3g?oc=5",
+   "source": "WESH",
+   "time": "2027-01-02T01:46:16+00:00"
+  },
+  {
+   "title": "Five hospitalised after JetBlue flight carrying 141 skids off Florida runway following landing gear malfu",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNUWhvX094c0I5bGJmMlBMYV85VzQ5LVFsTk54Y3A5RUhCbzdvNzZwT0NTSFhuTDNTeVRNZjVMRVdacHlNUlhhZ01KMllSbnUwSmUxMURyVV9lakp4V0ZlR25tT3lYZlF1blg0TzBWRG1jNjI1MmNDWlo5LS14MGdkdU5IaWtuZjRNaEVWQjlIZlJkTm5ROTVld2hVVjJqZ1piRUc5ZnlCaGtaRGRQOWpZMnZoakM5Q3BoM2VoRDkxblNaUFNOREdWUFJ3SndvdHg1RnhCSW1XRklyWEpZS3BVQlB0RHdidFhvRGpxMW1ZeVRqaUE2ZDJJZ3FGVS1Lb0wxRjhCa0hmTTVmd20wV1U40gGUAkFVX3lxTE1MYm44SF9UdWRRT240aklaeWJZQkRCM2ZYM3Ayei02WnluY3RLZk5lbE9qN3ZPMnBDZFJFQ09vWGNrWUhlcVpsTEMtb211dlZPc3VGd0V3dVg2WEpId2Qxek1LNWlITXJiSkFwQnNGb1VzRE5DRGY5aDVYVElacExxeThyNENWUlFZSUpyUm5KRW45ZWRuczhiMXY0V1Z5NGlldWV1ZElYSS1mdEl5YS1vTlMyREdtZW1CT3haR0M0Vm9JMW5QTkhqSmF1TDlwdkw4MjNlYmFZcEg5SWU1bXVfclBJVW13WWRtQzhDZ0ZWV0Z6aEVMcFJEaFgtbURMSWNpc1ZxLUhiTmhoQ3hrMGRXTE5Zag?oc=5",
+   "source": "The Times of India",
+   "time": "2027-01-02T01:32:00+00:00"
+  },
+  {
+   "title": "Report: FAA Expected to Strike Deal for Ten Percent Stake in Air Space Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR2UzV2RaV0phbmNlclhMXzdQLXdqcEhjWUduOXJLbFVoQ1FlSUNMZ3Nod0x2VmwtTnphUEtvZTVoc2ktdzgwZldDcnNaanBaVFA4ZWN2bFBGYXEtQ1B3clFjeG1hcUZILS1BWVExT3hGekQySm1NSmJDQXdHQ3kxc1h1X05IS3VCYTZNUWRvSW9yZWU1bkk2bk9vUG9fZFp1YmkyQW94TDAyajRadDVucmhqOWQ2aDFGblZLNUZEdVRwanM?oc=5",
+   "source": "Breitbart",
+   "time": "2027-01-02T01:14:44+00:00"
+  },
+  {
+   "title": "New Year's Day OPPD outages leave thousands of southwest Omahans in the dark",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVEMzLXI2ZlJFNF9NaklHWmp6MzNUVjgzWjAzMzBoSUpWdksyQkdTUURQakwtaS1YdE9zUExaRjRiVE43VEQ0VE8yaDJ4LUxSYXFPYVZEZjl5SlZUZlZIa1JpQlZxbDFSN3FBa3A0bmxMY2tDNl9CemNrdXNORS00VHJMTXVUWl94d0N5U05sRTAzOE94ZFFFSFc5SEY?oc=5",
+   "source": "Lexington Clipper-Herald",
+   "time": "2027-01-02T01:06:43+00:00"
+  },
+  {
+   "title": "Over 440 Flight Delays and 120 Cancellations Hit Las Vegas Airport as High Winds Disrupt New Year\u2019s Day Travel",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcDFWWlNWX2tUUlY3MjdmaDlBV2hVb3UwMVYyTGJXVEtYWmxxMFo2ZFFldW9ycDQ1Y1Zldk9CWGNSQXNCS2VUdVo2dE52SHE4c0JrdXRFVXV1TWgyN09aUGo5UnMwU09aQ0drcDlQSVBvNGVNYVN0NGx6SlNweFhXbjNiOC1aeWVNdnFlT3JwWmdmbjI5R2lfQXdEdS02NmJhLWIxcTlNYmZVbmlnMzlCVXN2eHdMdE9IV05Id3dkWWNFOXR1V2dKSTBWeFJHamN5bmFfY09kcDFnM0doWFFZ?oc=5",
+   "source": "Nevada Globe",
+   "time": "2027-01-02T00:53:18+00:00"
+  },
+  {
+   "title": "JetBlue Nose Gear Collapse Closes Fort Lauderdale Airport",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUMW1feVRlbURfcE9QclFxMk5CU2MxWjRiWmZ1Zk9JQW54NHVVU3V0NDBwRTAzREhzUVMxbk9IZWc4X18wWlg5bGREajVQaklNVEpwbTlpRGtHaGo2TkNVcG9SNzhGb3JhdVBfTkZBOFhzaUViZ1VFRQ?oc=5",
+   "source": "Aviation Nepal",
+   "time": "2027-01-02T00:36:54+00:00"
+  },
+  {
+   "title": "5 hospitalized after JetBlue declares emergency at a South Florida airport",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMzByeUdmOVR0V05rRUxLdTA0TG9HNlJVb2FLU20zcmFSWjdtc2JIalBCeVR3LWNWNDZDc1pGdnQ5TWJSbjA1cmZrX1ltUUJibVV6dkgzenVWcURUQkR1a0RrVmRHS0FkbGJkcHlWbVAyLTctOEliUklXeXBYR3BNOWtFdE0wZExIWko1dHVCUW1GeU5GM3dLNDdqMk9TNHN1?oc=5",
+   "source": "Gulf Coast News and Weather",
+   "time": "2027-01-02T00:30:00+00:00"
+  },
+  {
+   "title": "FAA Ground Stop Lifts as American Airlines Nears Recovery",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVXJXVDFZbFJ5WHpjSUtyMGxhT1RKeTNSakp4V1ZxUlAxZDg2NUc3eGxMQUtTdllxSnNkV2xBZE9UdmVIR0FBRVg5RTBad3JRTlEtekE4TTdwWXFvNXh5RnR2NWxJRlVWUE5HVHBHUmd1T3ZOWXJseGpGVDE3WksyYTVocWVpMi1RSVFramdTRW1Vajg?oc=5",
+   "source": "findarticles.com",
+   "time": "2027-01-02T00:22:53+00:00"
+  },
+  {
+   "title": "Drawdown on Lake Wisconsin has some nearby concerned",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbEFxTjNhY2IyX0FZZXhMZ1RmMDBSMGRhSDhKUVBaZDc1Y3YyMDRtZHBIeWVmdE5qRHRYRXNvVWhXQjJYTkFhWGo3eGtoN0owOHFIdmlkMUhCdmMxU0xudGxtdGpUMEs5al9ia3dLRUVZbVA3VUJWNTJyWGR4Y3ltbU84SjlqYlc0dmlYRFJIRnl0SHZLTjN0Mmp4UVQ1ekd4YS1CcF9RbTY?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "time": "2027-01-02T00:17:13+00:00"
+  },
+  {
+   "title": "Fort Lauderdale Airport Closed After JetBlue Nose Gear Collapse",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWlJZUk5iMThLTlBrYTdvUjlvTVc5Vlk3b0pTNWdJLVh6YzJvY0M2QlhxYWlGNTVIVW5fZ2hFMG5pOXJocldlX1FZUlhaZ2xJQXJubUFHMVdDbkZMSjhhdlhlTUZsVW1XTzFMUGhPYlZoNHVoRDc1TlM5REVrSV9lQjhQbDNybE4zTGlFTGhkRUR5eGFCU1NLSXA5MFVfLTQ?oc=5",
+   "source": "Around Prague",
+   "time": "2027-01-02T00:04:01+00:00"
+  },
+  {
+   "title": "JetBlue plane slides down Florida runway on its nose",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdHJ0c284QjRCNkFjSlI2Yk96bUp6MWJyUkJTVFpSWmpZdFplbDVJckxHQzRwRU5VdF93eUNIN0FMSXJ1Y1ZFQ1F3alBRMjdzQzdZamlKVTd4YnRwMkd5V0VRN0hmekxxcFI1WkNtV1lYSHBHTjRLQnZndDFfb0lDUVBFYWxBNG1kVHVrUlREYS1OUjZGbTY2cFpPZnkyRTNEek8wT1FB0gG6AUFVX3lxTE13S3VYc3hJTGJjeWE4TzA4RVlUMWtiTTBNMWx5cmlucmpST28zSUJmWDBhaVNPcHlfQkZSREkzbDk4d01sZHV0WlZUUURndzlWYjVfWFh3dVNra2dnZmFkRm94QmNmRk9rQ2JUNFBvd1Qxb2QtT3dHN2NBSkJHM2Zud1g4T041R2lnNlhSUkdCeWwtTVRyUXJoMHpsenV0Rm52Q0V0cUxzaHl5SjlKaDluelhudlZ5ME1fdw?oc=5",
+   "source": "WSMV",
+   "time": "2027-01-01T23:49:00+00:00"
+  },
+  {
+   "title": "Airport closed after JetBlue flight\u2019s nose gear collapses, officials say",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb05vSXNQaWd2eWtSelVlNG8tM0NORnVqN05NZkgzcTZjSl84VjI4VGRCQ0R5MUdpR3lpVlNScE9oQjVCNEIydzFFNGZqQmlDWTk3OVZMMjRSbEY2UXJnYUdXYVZZUnQxU0U3aDFyUFZYak9pSFdKeTZpdzVwLUVEVlNHQmJVVVVsV3h5Zkt2WlVfX2JXaFRPVVJzV3V5NGlKUUhkMdIBuAFBVV95cUxPZUxqRkgzTTd0RWx3VHNqZzBQVXc0S1d5U3NjSHJ1UlZUOE81UXhSMHVveFlqOWZmYURvMEVfZkVYT2dObllSQ1RHRkN0YkdqZHQ5dnZYT0hENFJLMXF2ZkZLNVhEQTRZdmRROWhwdThIQmJvNmZINHZrRjFLYzFRQ2NtZ3llUVhwOG1hNHREWUp0V0lXLVBQTnZ6M20xTGNXOE1BN0xFTjlkM2FtME85dm9VbW5wbkZt?oc=5",
+   "source": "WCTV",
+   "time": "2027-01-01T23:49:00+00:00"
+  },
+  {
+   "title": "JetBlue Plane Lands Without Nose Gear, Skids Down Runway at Florida Airport, Prompting Emergency Evacuation",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOFB6dWNUUDMtZHp0c1hQSTR1cm5BNVNXSEo2U19jM2RkbmdFMXgydFJKX195eEpGZlpRX0lkeFBJbWtJU2REQlJLYjZ3QV9TZEJXb0pZb2hSbEJTN2Y2ZFZ0dDJLeERxclRnM3lyeGk4dElLSTgwbE5YYzJldmxMTzJPRmo1QWdBdnROLVlGbEZRek81U2l1b1lrcXdvS05tNFlvbHMxXzdyWWRHWVFyU0ZxS1RMTG8?oc=5",
+   "source": "People.com",
+   "time": "2027-01-01T23:44:38+00:00"
+  },
+  {
+   "title": "JetBlue flight evacuated after nose gear collapses at Florida airport",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUklDYnRuYk1ONVNrZE1vLTNjSGIxZzdObnZHSThNTkprVlcxUnREUk16UFIzajVaY0V1blFMQTJUdWpVUks2YWl6eDFKTEFvMm50MFRMUzJ4aEhpR0xPR3NyQlllU3dKZURMMXd6aXNEcnFfSVE0M1hSVjhtUlNfbUhVcGk4N2hBdVdxTXp2Z0RSN0YtMXJzMEZ3YkhBZw?oc=5",
+   "source": "dukagjini.com",
+   "time": "2027-01-01T23:35:25+00:00"
+  },
+  {
+   "title": "Mullin grilled about historic nationwide ground stop, tech outages",
+   "url": "https://news.google.com/rss/articles/CBMijhBBVV95cUxOVFl0TDVyN2o3YWNDRWxYaGpRVjcxZl9xbFZ4VjVmSXR1bU9JQU53MlJ2eHdud2ZaWXVyN1BkMVVCRFNLeVNSUlZOczNUVElLRnEza2ZTbURDcW4wQlh0M2dQODJHcXplXzh6RGdGUmFZd01nejRrMzZ6cHVTUjZXMXpscy1tYkZFOFRvREpUT2ttWGVRM0VCZWRQdmlCSTFsbTdnRzRJcmN4NlRhT3htNm5RSjNuZUhSQndDZUNNd20yM0lFWDczWldEaUpIYTBDQ1hXYTBLVEFZLUtRUjEwOGFhUTNjWEdyQjYzNkt3aFVCWnR2bGRKZTRFb21SbU1qcUtNaVpCai1INGs4MFBQbngwSS1MTzlwcXktYnlNaFVWUUEteWdhZHJ4LVlqaFVPUnlWRkFkV0hPNy1waEtvdDNaeXRFbURTbXRBbW1xbmZndzNrZVdaRVFyTTJKN2p1X2x4S2NvSU96aGdneHI2ckVoWV9qeDAtcklIeFFzT29ZakxvTEtvcElrM3BXMUE1SDc2ZU5lNTB2YWZsb19Fc3BNVldudWtveVJERktZM2c5eXRZSDNST08wcEFkQ1NBVV9vX3lkQ0x0cGJrQlBDM0dCNnhxLUVtc2pvalZsa2p4akRPcWtaczYtZWkxTWtBU05zOXhMV0Rjd3JuZ29ZUHJnd09jMWpndWFncDBpTldjdmpIdVB0TG1mR3QzZW83MjlKU1ZQcUxudEJ5RndYNHNRUHZaNlJPWlBjVk91cnAzSWxUX0FDWDFYNjFDOUFvWktMaVMtNDk1VjMyN212Yy1tb1BORmZkdG1ZR2V6UFVzaGpaOWlDTEthQUVMZVBROW1EeG15UHBuOV9DOVRlRjgxNDZtNk5fREJYdlh1NkNRdjRUSkUyT1F6MjQxTlBuX3JoY1JGUWtRZjN5SXdiYURJVEhrRloxZy05MDh0YkE0Mi1RQkdDUXNOOFJqMWFkTjVmb1g0SGxfVnlVc1JlME1JakRwd2I5UUJQMVFxSEdkNnJkWWdZRXFnbXdxWlQxWEI1RDFGZFR3Q0M4dE1GS05OUVhLMnkwTzg5YkY5czI1cW9iNDdKSDNGMC14cktOdTZ0ZFNneGJYQjhqTHI3Ym5yX1lYMHhlUGRoSk1ZNTdrSWNWWk5uRGFHWmZBaXRFUDFyc24tc2ZmNWZoM0VYU0R2TFltcXhHTlBCOGlBVnFkOWpIUHl4Ukl4c1Jud1lSdmZ1NHhUQk9uSHFLaXNkc204MlFseHYwcUtLMmVKeWJKVU5CUUE4MU1JTm51VlE5ekNhMFlTVEZVYUlXVzgybHI4cGp5bGQwUFVjbVlLVWlGbHVQaF95Uks0eURkVk1nTmFEMHdROGdvdnJMaWdtUXVaMlNoS2haUm8yUlU0aFRTUUY4TG9KNU5vd3pwQVpIcXhVSGRRQTdBTnI5RW5iYzI0bmkxakc2Z0lSb1RKREtCNmNNYU4zaF9VR09GNkNDWnRDNU5hQ0ZLZzBwZTZmREtzTXBKZnl3eXNpN05lWXowWERXWHFka3oyX3JSR2lLWkgzSEtKczF2YlAtUEcyaFVabHU3RHRTdFdnR0RfalZDczJxUlZ6cGFtcEU1VjI2RmJDZGczR21Jd0QzUmxlWS1RN1hVVWk2NzJwTzdqOUVJQVl3cnBLTm9DZS1aTmdITTdzVmtBdm53OFRsalV2S09MSW9zZ0RaODZBQlgzRkFJbl95NTM5eTg0dE9fM0hRaElrVERuSUlvTHhOLTFNUnVmTDZsbFBXeFBDUlJTdnB2X3pDaHQ4YjdVOUt3elRmUmJRaEI2N0xTUmRjdGxXc18xLUFxVkFQek1jU1dQSExLbjhaNkNzM1FYLXdfR015M0JCODNYUE9WZm5sOU1hM3c4MHp5cHlXcV9ROFNtUzRSY0xtd0d0VHpQLTFrVDc0dEhQaG0wYTRNeXo1aXlXekRfQzBsMF9oS05PMnUyNFVyVlJtR0JVdGt3ckt6SmNaMjFjWnpiY1EyZU11dG1SYXdzSzk4Qm1qcERtXzM4dVdTbS05NFRHVFpBSEVjcTVVT2NBLVlYTkJVZDZLWUZjN09DcUlXYkhCSU5Zc1lwUklNSXFHRHpMbmF2blB1VkhoX2YxTlVwSEZON3RNc0Q4cGVMTE5hWEFlQUllTDVUZTloU2ZtRzlpd2ZlRXo3UDIwMVZybVNXQjlxZTJpZkZjQmtwcmp6dXduU0syQzByUGxHZmFndUhHOUwyLTl5SHo4OVVWcnozQlpGcTBGcllMRzVfUFlhdjNRLXl5WDlKMktYaFpkTDBWWEVmSjQ1TFhVQW5pSnF1U28tZjZ0Y2Y5UnJHU291MDM1b0VqOGR2bVJrSVRucVVtNHZPbjN0Yl84TGdlWW9LSmZwWDJkSjRzbGs1ZFhQN184UG9WeFNuSXVyXzFNSVYzWWFodlozV1RMMXBWcTJPTlFyZzdlMDNMd1FmQS1kUS1xaWp1MG1yd00zX3U0LWRFSEFjbjE4a01oY0c1VXFOZk16RW9JVllpNm9BWmYwaXBkdVl3cUYxVWlLZU1DbjJsMmZ6aTVRMWkyNHYzNW5SdF9RdGZGYkZOSDluUnlwbVhsV2VSeUpndDM0d184UDh1MkhnRVYwMEVpWkczZkQzQ0wyZExKUWRnTTNvLXFDenpWNU40RHhyNmlDQlNzeUF4OHFXNTRtOEF5aG1PVWZQRzg5VkZWRDZnZTVJRmdpUTFUTTRaRXV3?oc=5",
+   "source": "ABC7 Los Angeles",
+   "time": "2027-01-01T23:28:53+00:00"
+  },
+  {
+   "title": "Fort Lauderdale-Hollywood International Airport closed due to aircraft emergency, FAA says",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZDdzbVZieTRvUFBVcHBIUTBNMnZtbnZ4aFA2VEZzbFB6anowZmpuMGNoeWRMQktIWEdvTU9jUnFzbFUtMHdONUpwQXVyc21NdGttbWpuRXZ0RjUxRWNESmpqMUtnTVBoNXN6cF8ySU1wNTdNWFZYdVdVS1AwZDRCOHdCeFAxcUdWWGpPMGxxNzJEY2Q2TzAzX3hMQk5rR2ZRWHNkOUZadXZYWGUtUWg0?oc=5",
+   "source": "WBAL News Radio",
+   "time": "2027-01-01T23:22:56+00:00"
+  },
+  {
+   "title": "Ground stop ordered after JetBlue flight crash lands at Florida airport",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRkpDaHJKZ1d5NHhxSnNFeE1DUTVKeFNHa19CeUhRUUkzNjVNZ0x6eFNYRU42WDlZNFhSMnp3RkZFSnR1TUw2NzJDczg5OWM2bk9PR01ET3ZQQ2tPSlFMLUswanhfcEduUmxZSDdnazVBQlVCVVJKWjFGQkE0VlgzYkRuQl9yUlBFazBkR1BlalpONHJmbXZJdk42Nm5FUkt2OXlRZ2tPMVlaUFd3cFNj?oc=5",
+   "source": "NBC News",
+   "time": "2027-01-01T23:19:00+00:00"
+  },
+  {
+   "title": "JetBlue Airbus A320 suffers apparent nose gear collapse at Fort Lauderdale",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZUluRHRyZmVuZ1NQZzFtZ2pnU3otSGt6Q3plNW4zSFh3V3Y0Zk1vbEowN09CMlQtQTl0QU8xVktLNHRkWlBPREhXSERyRHpQZ09SbDJUXzJ2eTBmdkJZcDZoS0pYejJvWFRmSkhRQXN3TzlKcF9VSXlBYzAzQmNhb0pCMmFUSWd0X2tldzRDN0hwcnFEMTl4ZWVQNklBZExVQWVnN1pQdGVQNlBMcjl4V0lndkZvblZYM0E?oc=5",
+   "source": "Aviation24.be",
+   "time": "2027-01-01T23:09:33+00:00"
+  },
+  {
+   "title": "JetBlue Flight's Landing Gear Collapses Leading to Ground Stop at Florida Airport",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQVVvU1NsOVJGcS0zem92Q3F3RFM0ZjFLRHhJbnZ1LS1YcWtmdDhMNjNCMFBJd015YlByMEtkWWx3Q2JGaDQ5NlZlQ2JCWjZXSTJHbTFTVVB5dDNxcFcxMHVGcG4xVkIyakt4N1VEa2N5ZXg1a2xvS1Z6SjNOQldpcVpEeWxKUERr?oc=5",
+   "source": "TMZ",
+   "time": "2027-01-01T23:04:13+00:00"
+  }
+ ],
+ "errors": []
+}
